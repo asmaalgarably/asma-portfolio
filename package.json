@@ -1,0 +1,27 @@
+{
+  "name": "asma-portfolio",
+  "version": "1.0.0",
+  "description": "High-caliber personal developer portfolio for Asma Al-Garably with serverless vector RAG chatbot",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "build:index": "python scripts/build_rag_index.py",
+    "test:rag": "python scripts/test_rag.py",
+    "test:js": "node tests/rag_engine.test.js",
+    "test:e2e": "python tests/e2e_smoke_test.py",
+    "test": "node tests/rag_engine.test.js && python scripts/test_rag.py && python tests/e2e_smoke_test.py"
+  },
+  "keywords": [
+    "portfolio",
+    "rag",
+    "vector-search",
+    "cosine-similarity",
+    "django",
+    "ai-integration",
+    "langchain",
+    "serverless"
+  ],
+  "author": "Asma Al-Garably",
+  "license": "MIT"
+}

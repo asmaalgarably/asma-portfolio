@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asma Al-Garably — AI Integration Engineer & Django Developer</title>
+  <meta name="description" content="Portfolio of Asma Al-Garably, AI Integration Engineer & Django Developer specializing in production RAG systems, LLM architectures, and intelligent automation.">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="stylesheet" href="css/chatbot.css">
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%233b82f6'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>">
+</head>
+<body>
+
+  <!-- Top Sticky Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-link">
+        <span class="brand-monogram">AG</span>
+        <div>
+          <span class="brand-name">Asma Al-Garably</span>
+          <span class="brand-title">/ AI Integration & Django</span>
+        </div>
+      </a>
+
+      <nav class="site-nav">
+        <ul class="nav-links">
+          <li><a href="#projects" class="nav-link">Projects & Case Studies</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#skills" class="nav-link">Tech Stack</a></li>
+          <li><a href="#mentorship" class="nav-link">Mentorship</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <!-- Theme Toggle Button -->
+          <button type="button" id="theme-toggle" class="icon-btn" title="Toggle Dark/Light Mode" aria-label="Toggle theme">
+            <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </button>
+
+          <!-- GitHub External Link -->
+          <a href="https://github.com/asmaalgarably" target="_blank" rel="noopener noreferrer" class="icon-btn" title="GitHub Profile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+
+          <!-- LinkedIn External Link -->
+          <a href="https://www.linkedin.com/in/asma-algarably" target="_blank" rel="noopener noreferrer" class="icon-btn" title="LinkedIn Profile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-status-pill">
+              <span class="status-dot"></span>
+              <span>Available for Remote AI & Backend Roles</span>
+            </div>
+            <div class="hero-name-arabic">أسماء الغرابلي</div>
+            <h1 class="hero-name">Asma Al-Garably</h1>
+            <div class="hero-title-tag">AI Integration Engineer & Django Developer</div>
+            <p class="hero-bio">
+              Bridging cutting-edge Large Language Models with production enterprise web systems. Specializing in deterministic, zero-hallucination RAG architectures, low-latency streaming endpoints, and intelligent automation pipelines.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <span>View Engineering Case Studies</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+              <button type="button" class="btn btn-secondary" onclick="window.chatbot.openDrawer()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path></svg>
+                <span>Chat with Serverless RAG</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Code Terminal Box -->
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+              </div>
+              <div class="terminal-title">asma_profile.py</div>
+              <div style="font-size:0.7rem; color:var(--text-muted)">Python 3.11</div>
+            </div>
+            <div class="terminal-body">
+              <p><span class="t-comment"># Engineer Specification</span></p>
+              <p><span class="t-keyword">from</span> dataclasses <span class="t-keyword">import</span> dataclass</p>
+              <br>
+              <p><span class="t-keyword">class</span> <span class="t-prop">AIIntegrationEngineer</span>:</p>
+              <p>&nbsp;&nbsp;name: str = <span class="t-str">"Asma Al-Garably"</span></p>
+              <p>&nbsp;&nbsp;degree: str = <span class="t-str">"B.Sc. Computer Science (AI/ML)"</span></p>
+              <p>&nbsp;&nbsp;alma_mater: str = <span class="t-str">"Al-Aqsa University"</span></p>
+              <p>&nbsp;&nbsp;current_role: str = <span class="t-str">"BasiraLens (AI & Django)"</span></p>
+              <p>&nbsp;&nbsp;mentorship: str = <span class="t-str">"Gaza Tech Mentorship"</span></p>
+              <p>&nbsp;&nbsp;core_stack: list = [</p>
+              <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"Python"</span>, <span class="t-str">"Django / DRF"</span>, <span class="t-str">"RAG Architectures"</span>,</p>
+              <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-str">"LangChain"</span>, <span class="t-str">"PostgreSQL"</span>, <span class="t-str">"n8n / UiPath"</span></p>
+              <p>&nbsp;&nbsp;]</p>
+              <p>&nbsp;&nbsp;zero_hallucination: bool = <span class="t-bool">True</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Engineering Case Studies Section -->
+    <section id="projects" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Production Projects</span>
+          <h2 class="section-heading">Featured Engineering Case Studies</h2>
+          <p class="section-subheading">
+            Architectural case studies demonstrating full-stack AI integrations, deterministic prompt guardrails, and enterprise automation pipelines.
+          </p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+          <button type="button" class="filter-btn is-active" data-filter="all">All Systems (5)</button>
+          <button type="button" class="filter-btn" data-filter="ai-rag">AI & RAG (3)</button>
+          <button type="button" class="filter-btn" data-filter="automation">Automation & RPA (1)</button>
+          <button type="button" class="filter-btn" data-filter="backend">Backend & ML (1)</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+
+          <!-- 1. Nour.AI -->
+          <article class="project-card" data-category="ai-rag">
+            <div class="project-card-header">
+              <div class="project-title-group">
+                <span class="project-subtitle">Conversational RAG Platform</span>
+                <h3 class="project-title">Nour.AI</h3>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/asmaalgarably/Nour.AI" target="_blank" rel="noopener noreferrer" class="icon-btn" title="GitHub Repo">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-tagline">
+              Production Django conversational web platform architected for RAG document knowledge integration with zero hallucination and real-time Server-Sent Events (SSE) streaming.
+            </p>
+            <div class="project-metrics-row">
+              <div class="metric-pill">
+                <span class="metric-val">70%</span>
+                <span class="metric-lbl">Token Cost Cut</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">&lt; 85ms</span>
+                <span class="metric-lbl">Vector Retrieval</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">0%</span>
+                <span class="metric-lbl">Hallucination</span>
+              </div>
+            </div>
+            <div class="project-tags-row">
+              <span class="tech-tag">Django</span>
+              <span class="tech-tag">RAG Architecture</span>
+              <span class="tech-tag">Python 3.11</span>
+              <span class="tech-tag">OpenAI API</span>
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">SSE Streaming</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm" data-open-case-study="nour-ai">
+                <span>Read Engineering Case Study</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. Fatoorah AI -->
+          <article class="project-card" data-category="automation">
+            <div class="project-card-header">
+              <div class="project-title-group">
+                <span class="project-subtitle">Saudi ZATCA Compliance</span>
+                <h3 class="project-title">Fatoorah AI (InvoiceX)</h3>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/asmaalgarably" target="_blank" rel="noopener noreferrer" class="icon-btn" title="GitHub Profile">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-tagline">
+              AI-driven invoice intake pipeline tailored for Saudi and Gulf markets. Combines OpenCV image enhancement, bilingual OCR, 15% VAT calculation validation, and UiPath RPA ERP injection.
+            </p>
+            <div class="project-metrics-row">
+              <div class="metric-pill">
+                <span class="metric-val">98.4%</span>
+                <span class="metric-lbl">OCR Accuracy</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">85%</span>
+                <span class="metric-lbl">Time Reduction</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">0%</span>
+                <span class="metric-lbl">Audit Violations</span>
+              </div>
+            </div>
+            <div class="project-tags-row">
+              <span class="tech-tag">OpenCV</span>
+              <span class="tech-tag">Tesseract OCR</span>
+              <span class="tech-tag">ZATCA 15% VAT</span>
+              <span class="tech-tag">UiPath RPA</span>
+              <span class="tech-tag">Python API</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm" data-open-case-study="fatoorah-ai">
+                <span>Read Engineering Case Study</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. n8n AI Sales Agent -->
+          <article class="project-card" data-category="ai-rag">
+            <div class="project-card-header">
+              <div class="project-title-group">
+                <span class="project-subtitle">Autonomous Pipeline</span>
+                <h3 class="project-title">n8n AI Sales Agent</h3>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/asmaalgarably/n8n-ai-sales-agent" target="_blank" rel="noopener noreferrer" class="icon-btn" title="GitHub Repo">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-tagline">
+              Autonomous sales qualification agent orchestrating event-driven webhooks, OpenAI function calling for structured lead parsing, and PostgreSQL state management.
+            </p>
+            <div class="project-metrics-row">
+              <div class="metric-pill">
+                <span class="metric-val">&lt; 3s</span>
+                <span class="metric-lbl">Lead Triage</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">100%</span>
+                <span class="metric-lbl">Schema Rigor</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">92%</span>
+                <span class="metric-lbl">Hands-free</span>
+              </div>
+            </div>
+            <div class="project-tags-row">
+              <span class="tech-tag">n8n</span>
+              <span class="tech-tag">OpenAI API</span>
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">Webhooks</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm" data-open-case-study="n8n-sales-agent">
+                <span>Read Engineering Case Study</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 4. LangChain AI Agents -->
+          <article class="project-card" data-category="ai-rag">
+            <div class="project-card-header">
+              <div class="project-title-group">
+                <span class="project-subtitle">Tool-Use Reasoning</span>
+                <h3 class="project-title">AI-Agents (ReAct Loop)</h3>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/asmaalgarably/AI-Agents" target="_blank" rel="noopener noreferrer" class="icon-btn" title="GitHub Repo">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-tagline">
+              Autonomous reasoning agents implementing LangChain ReAct loops, sandboxed read-only SQL query execution, and conversation memory buffering.
+            </p>
+            <div class="project-metrics-row">
+              <div class="metric-pill">
+                <span class="metric-val">Multi-turn</span>
+                <span class="metric-lbl">Reasoning</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">Read-Only</span>
+                <span class="metric-lbl">SQL Sandbox</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">Managed</span>
+                <span class="metric-lbl">Token Buffer</span>
+              </div>
+            </div>
+            <div class="project-tags-row">
+              <span class="tech-tag">LangChain</span>
+              <span class="tech-tag">Python 3.11</span>
+              <span class="tech-tag">SQL Sandboxing</span>
+              <span class="tech-tag">Pydantic</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm" data-open-case-study="langchain-agents">
+                <span>Read Engineering Case Study</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. Predictive Analytics & ML -->
+          <article class="project-card" data-category="backend">
+            <div class="project-card-header">
+              <div class="project-title-group">
+                <span class="project-subtitle">Data Science</span>
+                <h3 class="project-title">Predictive ML Pipelines</h3>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/asmaalgarably" target="_blank" rel="noopener noreferrer" class="icon-btn" title="GitHub Profile">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="project-tagline">
+              End-to-end predictive modeling pipelines developed across CodeAlpha & FlyRank engineering internships, covering feature engineering, tabular preprocessing, and cross-validation.
+            </p>
+            <div class="project-metrics-row">
+              <div class="metric-pill">
+                <span class="metric-val">5-Fold</span>
+                <span class="metric-lbl">Cross-Val</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">Auto</span>
+                <span class="metric-lbl">Feature Eng</span>
+              </div>
+              <div class="metric-pill">
+                <span class="metric-val">High</span>
+                <span class="metric-lbl">ROC-AUC</span>
+              </div>
+            </div>
+            <div class="project-tags-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Scikit-Learn</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">Statistical ML</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm" data-open-case-study="ml-predictive-pipelines">
+                <span>Read Engineering Case Study</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience & Journey Section -->
+    <section id="experience" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Engineering Career</span>
+          <h2 class="section-heading">Professional Journey & Impact</h2>
+          <p class="section-subheading">
+            Building reliable backend services, architecting conversational pipelines, and sharing technical mastery through active community mentorship.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- BasiraLens -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-period">2023 - Present</div>
+            <h3 class="timeline-role">AI Integration Engineer & Django Developer</h3>
+            <div class="timeline-company">BasiraLens • Remote</div>
+            <ul class="timeline-list">
+              <li>Architected and deployed production-grade Django and Django REST Framework endpoints for stateful AI interactions.</li>
+              <li>Designed end-to-end RAG pipelines pairing vector similarity search with structured domain knowledge bases.</li>
+              <li>Enforced strict JSON schema boundaries and prompt guardrails around LLM outputs to eliminate hallucination.</li>
+              <li>Optimized PostgreSQL database schemas, indexing strategies, and query performance for high-concurrency conversational sessions.</li>
+            </ul>
+          </div>
+
+          <!-- Gaza Tech Mentorship -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-period">2023 - Present</div>
+            <h3 class="timeline-role">Technical Mentor</h3>
+            <div class="timeline-company">Gaza Tech Mentorship Programs • Gaza, Palestine</div>
+            <ul class="timeline-list">
+              <li>Mentored emerging developers and university students in Python programming, Django backends, and Git workflows.</li>
+              <li>Conducted architectural workshops and detailed code reviews emphasizing defensive programming and clean code.</li>
+              <li>Empowered local developers to build practical portfolios bridging applied AI with production web backends.</li>
+            </ul>
+          </div>
+
+          <!-- Internships -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-period">2023</div>
+            <h3 class="timeline-role">Machine Learning Intern</h3>
+            <div class="timeline-company">CodeAlpha & FlyRank • Remote</div>
+            <ul class="timeline-list">
+              <li>Built end-to-end predictive machine learning pipelines using Python, Scikit-Learn, and Pandas.</li>
+              <li>Engineered features and evaluated models using cross-validation, precision-recall, and ROC-AUC metrics.</li>
+            </ul>
+          </div>
+
+          <!-- Education -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-period">Academic Background</div>
+            <h3 class="timeline-role">B.Sc. in Computer Science — AI/ML Specialization</h3>
+            <div class="timeline-company">Al-Aqsa University • Graduated with Honors</div>
+            <ul class="timeline-list">
+              <li>Specialized coursework in Artificial Intelligence, Machine Learning, Applied NLP, and Algorithms.</li>
+              <li>Undergraduate research focusing on practical vector representations, embeddings, and conversational AI architectures.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Tech Stack Matrix Section -->
+    <section id="skills" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Engineering Arsenal</span>
+          <h2 class="section-heading">Skills & Technical Stack</h2>
+          <p class="section-subheading">
+            Curated technologies, frameworks, and methodologies deployed across real-world production systems.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- AI & LLM Systems -->
+          <div class="skill-category-card">
+            <div class="skill-cat-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+              <span>AI & RAG Systems</span>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-pill" data-skill-name="RAG Architecture">
+                <div class="skill-pill-top">
+                  <span class="skill-name">RAG Architecture</span>
+                  <span class="skill-level">Expert</span>
+                </div>
+                <span class="skill-desc">Chunking, vector embeddings, similarity search</span>
+              </div>
+              <div class="skill-pill" data-skill-name="Prompt Engineering">
+                <div class="skill-pill-top">
+                  <span class="skill-name">Prompt Engineering</span>
+                  <span class="skill-level">Expert</span>
+                </div>
+                <span class="skill-desc">Defensive guardrails, JSON schemas, few-shot</span>
+              </div>
+              <div class="skill-pill" data-skill-name="LangChain">
+                <div class="skill-pill-top">
+                  <span class="skill-name">LangChain</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <span class="skill-desc">ReAct agents, tool use, memory buffers</span>
+              </div>
+              <div class="skill-pill" data-skill-name="LLM APIs">
+                <div class="skill-pill-top">
+                  <span class="skill-name">LLM APIs</span>
+                  <span class="skill-level">Expert</span>
+                </div>
+                <span class="skill-desc">OpenAI, Anthropic Claude, function calling</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend & Web Architecture -->
+          <div class="skill-category-card">
+            <div class="skill-cat-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              <span>Backend & Web</span>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-pill" data-skill-name="Python">
+                <div class="skill-pill-top">
+                  <span class="skill-name">Python 3.11</span>
+                  <span class="skill-level">Expert</span>
+                </div>
+                <span class="skill-desc">Async, typing, OOP, architectural patterns</span>
+              </div>
+              <div class="skill-pill" data-skill-name="Django">
+                <div class="skill-pill-top">
+                  <span class="skill-name">Django & DRF</span>
+                  <span class="skill-level">Expert</span>
+                </div>
+                <span class="skill-desc">RESTful APIs, ORM optimization, auth</span>
+              </div>
+              <div class="skill-pill" data-skill-name="SSE Streaming">
+                <div class="skill-pill-top">
+                  <span class="skill-name">SSE Streaming</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <span class="skill-desc">Server-Sent Events for real-time tokens</span>
+              </div>
+              <div class="skill-pill" data-skill-name="PostgreSQL">
+                <div class="skill-pill-top">
+                  <span class="skill-name">PostgreSQL / SQLite</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <span class="skill-desc">Schema design, indexing, JSONB storage</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Automation & Tooling -->
+          <div class="skill-category-card">
+            <div class="skill-cat-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              <span>Automation & RPA</span>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-pill" data-skill-name="n8n">
+                <div class="skill-pill-top">
+                  <span class="skill-name">n8n Automation</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <span class="skill-desc">Event-driven workflows, webhooks, LLM nodes</span>
+              </div>
+              <div class="skill-pill" data-skill-name="UiPath">
+                <div class="skill-pill-top">
+                  <span class="skill-name">UiPath RPA</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <span class="skill-desc">Unattended robots, ERP automated intake</span>
+              </div>
+              <div class="skill-pill" data-skill-name="Computer Vision">
+                <div class="skill-pill-top">
+                  <span class="skill-name">OpenCV & Tesseract</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <span class="skill-desc">Image deskewing, binarization, bilingual OCR</span>
+              </div>
+              <div class="skill-pill" data-skill-name="Git & Tooling">
+                <div class="skill-pill-top">
+                  <span class="skill-name">Git & DevOps</span>
+                  <span class="skill-level">Expert</span>
+                </div>
+                <span class="skill-desc">Version control, CI/CD, Pydantic validation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mentorship & Community Impact Section -->
+    <section id="mentorship" class="section-padding">
+      <div class="container">
+        <div class="mentorship-card">
+          <div>
+            <span class="section-tag">Community & Leadership</span>
+            <h2 class="mentorship-title">Technical Mentorship in Gaza</h2>
+            <p class="mentorship-desc">
+              Beyond engineering production code, Asma actively mentors university students and junior software engineers in Gaza. She fosters engineering rigor, resilient problem-solving, and practical skills in Python, web architecture, and applied AI.
+            </p>
+            <div class="mentorship-pillars">
+              <div class="pillar-box">
+                <div class="pillar-title">Backend Rigor</div>
+                <div class="pillar-desc">Teaching Django architectural patterns and relational database optimization.</div>
+              </div>
+              <div class="pillar-box">
+                <div class="pillar-title">Applied AI</div>
+                <div class="pillar-desc">Demystifying RAG, vector search, and API schema guardrails.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+              </div>
+              <div class="terminal-title">mentorship_philosophy.md</div>
+            </div>
+            <div class="terminal-body" style="font-size:0.8rem;">
+              <p><span class="t-comment"># Mentorship Principles</span></p>
+              <p>• <strong>Resilience:</strong> Engineering solutions despite environmental constraints.</p>
+              <p>• <strong>Craftsmanship:</strong> Writing verifiable, readable, and tested code.</p>
+              <p>• <strong>Community:</strong> Elevating Palestinian tech talent to global competitiveness.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Collaboration Section -->
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-heading">Let's Build Something High-Impact</h2>
+          <p class="section-subheading">
+            Open for remote AI Integration Engineer and Django Developer roles, high-impact consulting projects, and technical mentorship collaborations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3 style="font-size:1.25rem; font-weight:700; margin-bottom:1rem;">Direct Channels</h3>
+            <div class="contact-channels">
+              <div class="contact-channel-row">
+                <div class="channel-info">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  <span>github.com/asmaalgarably</span>
+                </div>
+                <a href="https://github.com/asmaalgarably" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Visit Profile</a>
+              </div>
+
+              <div class="contact-channel-row">
+                <div class="channel-info">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                  <span>linkedin.com/in/asma-algarably</span>
+                </div>
+                <a href="https://www.linkedin.com/in/asma-algarably" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Connect</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card" style="display:flex; flex-direction:column; justify-content:center; text-align:center;">
+            <div style="font-size:2rem; margin-bottom:0.75rem;">🇵🇸</div>
+            <h3 style="font-size:1.15rem; font-weight:700; margin-bottom:0.35rem;">Remote Worldwide Collaboration</h3>
+            <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:1.25rem;">
+              Based in Gaza, Palestine. Experienced in async collaboration across European, Gulf, and US time zones.
+            </p>
+            <button type="button" class="btn btn-primary" onclick="window.chatbot.openDrawer(); window.chatbot.dom.input.value='How can I hire or contact Asma?'; window.chatbot.handleSendMessage();">
+              <span>Ask RAG Assistant About Hiring</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">Asma Al-Garably — AI Integration Engineer & Django Developer</span>
+        <span class="footer-copyright">Serverless Vector RAG Architecture • Zero Server Hosting Cost</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/asmaalgarably" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/asma-algarably" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+        <a href="#hero" class="footer-link">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================== -->
+  <!-- FLOATING RAG CHATBOT WIDGET -->
+  <!-- ========================================== -->
+
+  <!-- Floating Launcher Button -->
+  <button type="button" id="rag-launcher" class="rag-launcher" title="Ask Asma's AI Assistant" aria-label="Open AI Assistant">
+    <span id="rag-launcher-badge" class="rag-launcher-badge">ASK AI</span>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg>
+  </button>
+
+  <!-- Backdrop -->
+  <div id="rag-backdrop" class="rag-backdrop"></div>
+
+  <!-- Chat Drawer -->
+  <aside id="rag-drawer" class="rag-drawer" aria-label="Asma AI Chat Assistant">
+    <!-- Header -->
+    <div class="rag-drawer-header">
+      <div class="rag-header-left">
+        <div class="rag-avatar-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path></svg>
+        </div>
+        <div class="rag-header-info">
+          <div class="rag-header-title">Asma AI Assistant</div>
+          <div class="rag-header-meta">
+            <span class="rag-status-dot"></span>
+            <span id="rag-status-badge">Serverless RAG Active</span>
+            <span id="rag-latency-badge" class="rag-latency-badge">&lt; 15ms</span>
+          </div>
+        </div>
+      </div>
+      <div class="rag-header-actions">
+        <button type="button" id="rag-clear-btn" class="icon-btn" title="Clear Chat History">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+        </button>
+        <button type="button" id="rag-close-btn" class="icon-btn" title="Close Drawer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Messages Container -->
+    <div id="rag-messages" class="rag-messages-area">
+      <!-- Welcome Message Card -->
+      <div class="rag-msg rag-msg-assistant rag-msg-welcome">
+        <div class="rag-msg-body">
+          <div class="rag-welcome-card">
+            <div class="rag-welcome-title">Welcome to Asma's Portfolio Assistant</div>
+            <p class="rag-welcome-text">
+              I run <strong>100% serverlessly in your browser</strong> using vector cosine similarity search over Asma's verified engineering case studies, bio, and technical specifications. Zero external server costs. Zero hallucination.
+            </p>
+            <div class="rag-welcome-features">
+              <span>• Semantic Vector Retrieval over 39 Knowledge Chunks</span>
+              <span>• Real RAG Provenance &amp; Cosine Similarity Feedback</span>
+              <span>• Inspect Raw Augmented Prompts on Demand</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Suggested Quick Chips -->
+    <div class="rag-chips-wrapper">
+      <div class="rag-chips-label">Suggested Prompts</div>
+      <div id="rag-chips" class="rag-chips-list"></div>
+    </div>
+
+    <!-- Chat Input Area -->
+    <div class="rag-drawer-footer">
+      <form id="rag-form" class="rag-form">
+        <input type="text" id="rag-input" class="rag-input-box" placeholder="Ask about Nour.AI, ZATCA VAT, Django..." autocomplete="off">
+        <button type="submit" class="rag-send-btn" title="Send Query">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+        </button>
+      </form>
+      <span class="rag-footer-note">Local Cosine Similarity Vector Search • Zero Server Lag • Grounded Provenance</span>
+    </div>
+  </aside>
+
+  <!-- ========================================== -->
+  <!-- CASE STUDY MODAL -->
+  <!-- ========================================== -->
+  <div id="modal-backdrop" class="modal-backdrop"></div>
+  <div id="case-study-modal" class="case-study-modal" role="dialog" aria-modal="true">
+    <div class="modal-header-bar">
+      <span style="font-family:var(--font-mono); font-size:0.75rem; font-weight:700; color:var(--text-muted);">ENGINEERING ARCHITECTURE DEEP-DIVE</span>
+      <button type="button" id="modal-close-btn" class="icon-btn" title="Close Modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <div id="modal-body-content" class="modal-scroll-area">
+      <!-- Dynamically filled by CaseStudyModal in app.js -->
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data-service.js"></script>
+  <script src="js/rag-engine.js"></script>
+  <script src="js/chatbot-ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
