@@ -22,7 +22,7 @@ This portfolio is engineered specifically for technical recruiters, engineering 
 - **Modern JavaScript (ES6+):** Zero third-party runtime library dependencies. Lightweight, fast, and completely auditable.
 
 ### Serverless Vector RAG Pipeline
-- **Knowledge Base (`data/knowledge_base/*.md`):** 7 comprehensive markdown documents covering Asma's bio, education at Al-Aqsa University, role at BasiraLens, Gaza tech mentorship, key projects, and tech stack.
+- **Knowledge Base (`data/knowledge_base/*.md`):** Comprehensive markdown documents covering Asma's bio, education at Al-Aqsa University, machine learning training, key projects, and tech stack.
 - **Sparse Dense Normalized Vector Space (`data/knowledge_base/index.json`):** Pre-indexed vocabulary with smoothed Inverse Document Frequency ($IDF$) weights and $L2$-normalized chunk vectors.
 - **Cosine Similarity Engine (`js/rag-engine.js`):**
   $$\text{Cosine Similarity}(q, c) = \frac{q \cdot c}{\|q\|_2 \|c\|_2}$$
@@ -54,7 +54,7 @@ asma-portfolio/
 │
 ├── data/
 │   └── knowledge_base/
-│       ├── bio.md               # Asma's background, BasiraLens role, Al-Aqsa University
+│       ├── bio.md               # Asma's background, education, and machine learning training
 │       ├── nour_ai.md           # Nour.AI Django conversational RAG case study
 │       ├── fatoorah_ai.md       # Fatoorah AI Saudi ZATCA VAT & UiPath RPA case study
 │       ├── n8n_sales_agent.md   # Autonomous sales agent pipeline with n8n & PostgreSQL
@@ -146,7 +146,7 @@ This script will:
 - **Name:** Asma Al-Garably (أسماء الغرابلي)
 - **Title:** AI Integration Engineer & Django Developer
 - **Alma Mater:** Al-Aqsa University — B.Sc. in Computer Science with AI/ML Specialization
-- **Experience:** AI Integration Engineer & Django Developer at **BasiraLens**
+- **Specialization:** Autonomous AI Agents & Enterprise RAG Systems
 - **Mentorship:** Technical Mentor in **Gaza Tech Mentorship programs**
 - **GitHub:** [https://github.com/asmaalgarably](https://github.com/asmaalgarably)
 - **LinkedIn:** [https://www.linkedin.com/in/asma-algarably](https://www.linkedin.com/in/asma-algarably)
