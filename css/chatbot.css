@@ -58,7 +58,7 @@
 .rag-backdrop {
   position: fixed;
   inset: 0;
-  background-color: rgba(15, 23, 42, 0.4);
+  background-color: rgba(0, 0, 0, 0.55);
   backdrop-filter: blur(2px);
   z-index: 95;
   opacity: 0;
@@ -123,21 +123,51 @@
 .rag-header-info {
   display: flex;
   flex-direction: column;
+  gap: 0.2rem;
 }
 
 .rag-header-title {
-  font-size: 1rem;
-  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
   color: var(--text-primary);
   line-height: 1.2;
+}
+
+.rag-copilot-pill {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.15rem 0.55rem;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: #10b981;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.04em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.rag-copilot-pill::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #10b981;
+  animation: pulse-dot 1.8s infinite;
 }
 
 .rag-header-meta {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.45rem;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   color: var(--text-muted);
 }
 
@@ -146,15 +176,7 @@
   height: 6px;
   border-radius: 50%;
   background-color: #10b981;
-}
-
-.rag-latency-badge {
-  padding: 0.1rem 0.4rem;
-  background-color: var(--badge-bg);
-  border: 1px solid var(--badge-border);
-  border-radius: var(--radius-sm);
-  color: var(--accent-secondary);
-  font-weight: 600;
+  animation: pulse-dot 2s infinite ease-in-out;
 }
 
 .rag-header-actions {

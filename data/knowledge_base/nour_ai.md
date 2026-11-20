@@ -1,33 +1,30 @@
 # Project Case Study: Nour.AI
+<!-- الكلمات الدلالية: نور، محادثة، شات، دجانغو، بايثون، ذكاء اصطناعي، nour, django, chat, prompt engineering -->
 
 ## Project Metadata
 - **Project Name:** Nour.AI
-- **Repository:** https://github.com/asmaalgarably/Nour.AI
-- **Role:** Lead Architect & Developer
-- **Core Stack:** Python 3.11, Django, Django REST Framework (DRF), OpenAI APIs, Vector Similarity Search, RAG Architecture, PostgreSQL, Redis, Server-Sent Events (SSE).
+- **Repository:** https://github.com/asmaalgarably/Nour-AI
+- **Role:** Lead Architect & Full-Stack AI Developer
+- **Core Stack:** Python 3.11, Django, Prompt Engineering, OpenAI APIs, PostgreSQL, REST Architecture, JavaScript, HTML5/CSS3.
 
 ## Executive Summary
-Nour.AI is a conversational web application designed to solve the critical flaw of standard LLM chatbots: hallucination and ignorance of proprietary organizational knowledge. Built on a rock-solid Django foundation, Nour.AI integrates an end-to-end Retrieval-Augmented Generation (RAG) pipeline allowing users to upload specialized documents and query them in natural language with strict provenance and source attribution.
+Nour.AI is an AI-powered conversational web application built on Django. It provides a clean, responsive chat interface where users interact with prompt-engineered LLMs through natural language. Built with modular API architecture, the system is architected for clean prompt decoupling and future document-based RAG integration.
 
 ## System Architecture & Data Flow
-1. **Document Ingestion & Chunking:**
-   - Ingests PDF, DOCX, and plain text documents.
-   - Applies semantic chunking with overlapping windows (typically 400-600 tokens with a 50-token overlap) to preserve contextual boundaries across chunk splits.
-   - Cleans markdown, strips boilerplates, and generates normalized metadata (source document ID, page number, heading hierarchy).
+1. **Django Backend & API Layer:**
+   - Modular Django app architecture with clean separation of views, chat services, and prompt templates.
+   - REST endpoints handling message dispatch, conversation history, and user sessions.
 
-2. **Vector Embedding & Storage:**
-   - Computes high-dimensional dense vector embeddings for each document chunk.
-   - Stores normalized vectors alongside chunk text and metadata for fast similarity lookup.
+2. **Prompt Engineering & System Templates:**
+   - Dedicated prompt templates enforcing persona consistency, deterministic responses, and low-latency token generation.
+   - Guardrails against prompt leakage and erratic model behavior.
 
-3. **Hybrid Retrieval & Reranking:**
-   - Implements Cosine Similarity vector retrieval paired with keyword search to catch specific technical terms and proper nouns.
-   - Top-k candidate chunks are ranked by cosine similarity score (`cos_sim(q, c) = (q · c) / (||q|| * ||c||)`).
-   - Only chunks exceeding a strict confidence threshold are admitted into the prompt context window.
+3. **Responsive Conversational Interface:**
+   - Intuitive, modern chat UI supporting multi-turn dialogue with real-time feedback.
+   - Mobile-first responsive styling optimized for fast client-side rendering.
 
-4. **Prompt Engineering & Grounded Generation:**
-   - Dynamically constructs a structured system prompt injecting the retrieved context chunks with explicit delimiters.
-   - Enforces zero-hallucination guardrails: if the retrieved context does not contain the answer, the model is instructed to state that the information is absent rather than fabricating details.
-   - Uses Server-Sent Events (SSE) to stream generated tokens to the front-end in real time.
+4. **Extensibility & Knowledge Roadmap:**
+   - Clean data models designed for future ingestion of enterprise documents and vector similarity search.
 
 ## Key Technical Challenges & Solutions
 - **Challenge: Context Window Token Bloat & Latency:**

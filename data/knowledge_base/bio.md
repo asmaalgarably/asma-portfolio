@@ -1,34 +1,36 @@
 # Biography & Professional Profile: Asma Al-Garably
+<!-- الكلمات الدلالية: من هي، مين اسما، مين أسماء، شو بتعمل، قديش معدلها، كم معدلها، معدل، دراسة، جامعة الأقصى، bio, experience, gpa, education, github, مشاريع -->
 
 ## Overview
 - **Name:** Asma Al-Garably (أسماء الغرابلي)
-- **Role:** AI Integration Engineer & Django Developer
-- **Specialization:** Production LLM Applications, Serverless & Embedded RAG Systems, Django Backend Architecture, and Intelligent Automation.
-- **Location:** Gaza, Palestine
-- **GitHub:** https://github.com/asmaalgarably
+- **Role:** AI Engineer
+- **Specialization:** Production AI Applications, Autonomous AI Agents (LangGraph, n8n), Enterprise RAG Architectures, Full-Stack AI Integration, and Offline-First PWAs.
+- **Location:** Gaza, Palestine (Available for remote roles worldwide across EU, Gulf, and US time zones)
+- **Email:** asmaalgarably@gmail.com
+- **GitHub:** https://github.com/asmaalgarably (20+ public repositories)
 - **LinkedIn:** https://www.linkedin.com/in/asma-algarably
 
 ## Professional Identity & Philosophy
-Asma Al-Garably is a software engineer specializing in bridging cutting-edge Large Language Models (LLMs) with robust enterprise web backends. She champions deterministic, low-latency, and zero-hallucination AI systems. Rather than relying on fragile black-box wrappers, Asma designs architectures with strict schema enforcement, vector similarity retrieval, and comprehensive validation guardrails.
+Asma Al-Garably is an AI Engineer focused on architecting intelligent applications, autonomous AI Agents, and enterprise-grade RAG systems. She specializes in building AI-managed user interfaces, multi-agent reasoning workflows, and zero-hallucination knowledge retrieval pipelines backed by robust Django and Next.js platforms.
 
 ## Education & Academic Background
 - **Institution:** Al-Aqsa University
 - **Degree:** Bachelor of Science in Computer Science
 - **Specialization:** Artificial Intelligence and Machine Learning (AI/ML)
-- **Academic Focus:** Data structures, database management systems, applied machine learning, statistical modeling, and natural language processing.
+- **Academic Standing:** Graduated with High Honors — **Cumulative GPA: 94%** (امتياز مع مرتبة الشرف بمعدل 94%).
+- **Academic Focus:** Artificial intelligence, machine learning, applied natural language processing, vector representations, embeddings, and conversational AI architectures.
 
-## Professional Experience
-### 1. BasiraLens — AI Integration Engineer & Django Developer
-- Architected and deployed production-grade Django and Django REST Framework (DRF) backend services.
-- Designed end-to-end Retrieval-Augmented Generation (RAG) pipelines integrating vector embeddings with domain-specific knowledge bases.
-- Implemented structured output validation and robust error-handling layers around LLM API endpoints to prevent hallucination.
-- Optimized PostgreSQL database schemas, indexing strategies, and query performance for high-concurrency conversational sessions.
+## Core GitHub Production Repositories
+1. **AI-security-agent**: Autonomous AI & Cybersecurity Intelligence Agent with LangGraph, Gemini 2.5 Flash, Prompt Injection Defense, Pydantic CoT, and GitHub Actions daily runners.
+2. **Nour-AI**: Production conversational AI web platform on Django with prompt-engineered responses and document grounding.
+3. **daftar-gaza**: Offline-first Next.js 14 PWA for retail store debt management in Gaza with thermal receipt printing, QR verification, and WhatsApp statements.
+4. **InvoiceX-Automation (Fatoorah AI)**: AI invoice intake platform validating Saudi ZATCA 15% VAT and injecting data into ERPs via UiPath RPA.
+5. **n8n-ai-sales-agent**: Autonomous lead qualification and dynamic PostgreSQL query generation using OpenAI function calling.
+6. **diabetes-prediction**: Clinical decision-support system with Random Forest, SMOTE, EasyOCR medical image intake, and PDF report generation.
+7. **Afaq-Analysis-API**: Multimodal AI drawing analysis API deployed on Render.
+8. **flyrank-ml-internship & CodeAlpha**: Search ranking analysis and credit scoring (93% accuracy) models.
 
-### 2. Gaza Tech Mentorship Programs — Technical Mentor
-- Mentored emerging Palestinian developers and computer science students in Python fundamentals, Django backend engineering, and clean code practices.
-- Conducted regular code reviews, architectural workshops, and guided students through real-world portfolio projects.
-- Fostered resilience, problem-solving mindsets, and practical engineering skills within the Gaza tech community.
-
-### 3. Machine Learning Internships (CodeAlpha & FlyRank)
-- Built end-to-end predictive machine learning pipelines using Python, Scikit-Learn, and Pandas.
+## Professional Experience & Training
+### 1. Machine Learning Engineering Internships & Training (CodeAlpha & FlyRank) (2023)
+- Built end-to-end predictive machine learning pipelines using Python, Scikit-Learn, and Pandas during specialized engineering training.
 - Implemented data preprocessing, feature engineering, cross-validation, and performance metrics evaluation for customer analytics and classification tasks.

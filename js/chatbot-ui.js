@@ -37,15 +37,15 @@
       this.renderQuickChips();
 
       try {
-        await this.engine.load('data/knowledge_base/index.json');
+        await this.engine.load();
         if (this.dom.statusBadge) {
-          this.dom.statusBadge.textContent = 'Serverless Vector RAG Active';
+          this.dom.statusBadge.textContent = 'Online & Grounded';
           this.dom.statusBadge.classList.add('status-ready');
         }
       } catch (err) {
         console.warn('Could not load index directly, using embedded fallback or local test data:', err);
         if (this.dom.statusBadge) {
-          this.dom.statusBadge.textContent = 'RAG Initialized';
+          this.dom.statusBadge.textContent = 'Online';
         }
       }
     }
@@ -125,11 +125,12 @@
     renderQuickChips() {
       if (!this.dom.chipsContainer) return;
       const suggestions = [
-        "Tell me about Nour.AI architecture",
-        "How does Fatoorah AI validate Saudi VAT?",
-        "What is Asma's experience with Django & BasiraLens?",
-        "What AI agents has Asma built with LangChain & n8n?",
-        "How can I contact Asma?"
+        "ما هي معمارية مشروع Nour.AI؟",
+        "كيف يعمل فحص ضريبة ZATCA في Fatoorah AI؟",
+        "كيف يمكنني التواصل معك؟",
+        "رابط حسابك على LinkedIn؟",
+        "Tell me about Nour.AI",
+        "How can I contact you?"
       ];
 
       this.dom.chipsContainer.innerHTML = '';
@@ -155,37 +156,36 @@
       this.appendUserMessage(text);
       this.scrollToBottom();
 
-      // Show typing / retrieval indicator
-      const typingId = this.showTypingIndicator();
+      const isArabic = /[\u0600-\u06FF]/.test(text);
+
+      // Show typing / retrieval indicator with thoughtful text
+      const typingId = this.showTypingIndicator(isArabic);
+      this.scrollToBottom();
 
       try {
-        const searchResult = this.engine.search(text, { topK: 3, threshold: 0.10 });
-        const latency = searchResult.latencyMs || 8.2;
-        if (this.dom.latencyBadge) {
-          this.dom.latencyBadge.textContent = `${latency}ms retrieval`;
-        }
+        // Natural thinking pause (850ms - 1300ms) for realistic AI reasoning
+        const thinkingDelay = Math.floor(Math.random() * 450) + 850;
+        await new Promise(r => setTimeout(r, thinkingDelay));
 
+        const searchResult = this.engine.search(text, { topK: 3, threshold: 0.10 });
         const synthesis = this.engine.synthesizeAnswer(text, searchResult.results || []);
         
         // Remove typing indicator
         this.removeTypingIndicator(typingId);
 
-        // Append assistant message with real RAG source feedback
-        this.appendAssistantMessage({
+        // Stream assistant message with typewriter effect
+        await this.appendAssistantMessageStream({
           query: text,
-          answer: synthesis.answer,
-          retrievedChunks: searchResult.results || [],
-          latencyMs: latency,
-          prompt: this.engine.buildAugmentedPrompt(text, searchResult.results || [])
+          answer: synthesis.answer
         });
       } catch (err) {
         console.error('RAG Error:', err);
         this.removeTypingIndicator(typingId);
         this.appendAssistantMessage({
           query: text,
-          answer: "An error occurred while executing the serverless vector search. Please try rephrasing your question.",
-          retrievedChunks: [],
-          latencyMs: 0
+          answer: isArabic
+            ? "حدث خطأ أثناء معالجة السؤال، يرجى المحاولة مرة أخرى."
+            : "An error occurred while retrieving verified information. Please try rephrasing your inquiry."
         });
       } finally {
         this.isProcessing = false;
@@ -204,84 +204,63 @@
       this.dom.messagesContainer.appendChild(msgEl);
     }
 
-    appendAssistantMessage({ query, answer, retrievedChunks, latencyMs, prompt }) {
+    async appendAssistantMessageStream({ query, answer }) {
       const msgEl = document.createElement('div');
       msgEl.className = 'rag-msg rag-msg-assistant';
 
-      // Build source badges & accordion
-      let provenanceHTML = '';
-      if (retrievedChunks && retrievedChunks.length > 0) {
-        const badges = retrievedChunks.map(c => 
-          `<span class="rag-source-pill" title="${c.section}">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
-            <strong>${c.source}</strong> | Sim: ${c.similarity.toFixed(2)}
-          </span>`
-        ).join(' ');
+      msgEl.innerHTML = `
+        <div class="rag-msg-avatar" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <div class="rag-msg-body">
+          <div class="rag-msg-bubble stream-content"></div>
+        </div>
+      `;
 
-        const chunkDetails = retrievedChunks.map((c, i) => `
-          <div class="rag-chunk-item">
-            <div class="rag-chunk-header">
-              <span class="rag-chunk-tag">#${c.id}</span>
-              <span class="rag-chunk-title">${this.escapeHTML(c.section)}</span>
-              <span class="rag-chunk-score">Cosine Sim: ${c.similarity.toFixed(4)}</span>
-            </div>
-            <div class="rag-chunk-snippet">${this.escapeHTML(c.snippet)}</div>
-          </div>
-        `).join('');
+      this.dom.messagesContainer.appendChild(msgEl);
+      const bubble = msgEl.querySelector('.stream-content');
 
-        provenanceHTML = `
-          <div class="rag-provenance-box">
-            <div class="rag-provenance-bar">
-              <span class="rag-provenance-label">Verified Sources (${retrievedChunks.length}):</span>
-              <div class="rag-pills-row">${badges}</div>
-            </div>
-            <details class="rag-accordion">
-              <summary class="rag-accordion-trigger">
-                <span>Inspect Retrieved Chunks & Vector Data</span>
-                <span class="rag-accordion-meta">${latencyMs}ms</span>
-              </summary>
-              <div class="rag-accordion-content">
-                ${chunkDetails}
-                ${prompt ? `
-                  <div class="rag-prompt-preview">
-                    <strong>Augmented Prompt Passed to Generator:</strong>
-                    <pre><code>${this.escapeHTML(prompt)}</code></pre>
-                  </div>
-                ` : ''}
-              </div>
-            </details>
-          </div>
-        `;
-      } else {
-        provenanceHTML = `
-          <div class="rag-provenance-box rag-provenance-empty">
-            <span class="rag-provenance-label">Zero Out-of-Domain Hallucination Guardrail Active</span>
-          </div>
-        `;
+      // Rapid smooth token-by-token streaming effect
+      const words = answer.split(' ');
+      const totalWords = words.length;
+      const step = totalWords > 60 ? 3 : (totalWords > 25 ? 2 : 1);
+
+      for (let i = 0; i < totalWords; i += step) {
+        const slice = words.slice(0, i + step).join(' ');
+        bubble.innerHTML = this.renderMarkdown(slice);
+        this.scrollToBottom();
+        await new Promise(r => setTimeout(r, 22));
       }
+      bubble.innerHTML = this.renderMarkdown(answer);
+      this.scrollToBottom();
+    }
+
+    appendAssistantMessage({ query, answer }) {
+      const msgEl = document.createElement('div');
+      msgEl.className = 'rag-msg rag-msg-assistant';
 
       msgEl.innerHTML = `
         <div class="rag-msg-avatar" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
         </div>
         <div class="rag-msg-body">
           <div class="rag-msg-bubble">
             ${this.renderMarkdown(answer)}
           </div>
-          ${provenanceHTML}
         </div>
       `;
 
       this.dom.messagesContainer.appendChild(msgEl);
     }
 
-    showTypingIndicator() {
+    showTypingIndicator(isArabic = false) {
       const id = 'typing-' + Date.now();
       const el = document.createElement('div');
       el.id = id;
       el.className = 'rag-msg rag-msg-assistant rag-typing';
+      const label = isArabic ? 'جاري التفكير وتحضير الرد...' : 'Thinking and drafting response...';
       el.innerHTML = `
-        <div class="rag-msg-avatar">
+        <div class="rag-msg-avatar" aria-hidden="true">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
         </div>
         <div class="rag-msg-body">
@@ -289,7 +268,7 @@
             <div class="rag-dots">
               <span></span><span></span><span></span>
             </div>
-            <span class="rag-typing-label">Computing cosine similarity over knowledge vectors...</span>
+            <span class="rag-typing-label">${label}</span>
           </div>
         </div>
       `;

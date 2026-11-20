@@ -1,32 +1,28 @@
 # Project Case Study: n8n AI Sales Agent
 
 ## Project Metadata
-- **Project Name:** n8n Autonomous AI Sales Agent
+- **Project Name:** n8n AI Sales Agent
 - **Repository:** https://github.com/asmaalgarably/n8n-ai-sales-agent
-- **Role:** AI Pipeline Architect
-- **Core Stack:** n8n Workflow Automation, OpenAI API (Function Calling & Structured Outputs), PostgreSQL, Webhooks, Telegram/Slack Notifications.
+- **Role:** AI Pipeline & Automation Architect
+- **Core Stack:** n8n Workflow Automation, LangChain Tool Agent, OpenAI Chat Model, Window Buffer Memory, PostgreSQL (SQL Query Tool).
 
 ## Executive Summary
-An autonomous sales development pipeline built using n8n and OpenAI. The system listens for inbound prospect inquiries, qualifies leads through structured conversational evaluation, updates CRM records in PostgreSQL, and alerts sales executives for high-value enterprise prospects.
+An autonomous sales chat assistant built using n8n and LangChain. The workflow receives customer chat queries, utilizes an OpenAI-powered agent to reason over prospect intent, constructs dynamic read-only PostgreSQL queries over product and sales tables, and returns clean, structured information in real-time.
 
 ## Architecture & Workflow Phases
-1. **Inbound Trigger:**
-   - Webhook trigger connected to website contact forms and messaging channels.
-   - Parses prospect identity, company size, stated problem, and initial budget.
+1. **Chat Message Intake:**
+   - Native n8n Chat Trigger (`When chat message received`) listening for incoming customer queries.
+   - Forwards conversation history and current user message to the LangChain Agent.
 
-2. **LLM Function Calling & Intent Extraction:**
-   - The workflow invokes an OpenAI model configured with JSON schema function calling.
-   - Evaluates prospect intent, budget readiness, urgency, and technical fit against defined ICP (Ideal Customer Profile) metrics.
-   - Extracts structured parameters: `qualification_tier` (Tier 1: Enterprise, Tier 2: Mid-market, Tier 3: Low priority), `recommended_next_step`, and `risk_factors`.
+2. **LangChain Tool Agent & Memory:**
+   - The central AI Agent node leverages a Window Buffer Memory to maintain context across multi-turn exchanges.
+   - Connected to OpenAI Chat Model (GPT-4o Mini) for intent understanding, query decomposition, and conversational synthesis.
 
-3. **Persistent State Management:**
-   - Inserts and updates conversation history and prospect status in a PostgreSQL database.
-   - Tracks session states to prevent duplicate replies or contradictory qualification decisions.
-
-4. **Dynamic Escalation & Notification:**
-   - If `qualification_tier == "Enterprise"`, dispatches immediate alerts to team communication channels (Slack/Telegram) with a pre-drafted personalized discovery brief.
-   - For lower tiers, automatically schedules an asynchronous email follow-up sequence with relevant whitepapers and case studies.
+3. **Dynamic PostgreSQL Query Tool:**
+   - Uses n8n's PostgreSQL tool node to query product catalog and sales data in real time.
+   - Enforces read-only SELECT security to prevent unauthorized data mutation.
+   - Transforms raw database rows into readable, tailored sales recommendations for the user.
 
 ## Key Technical Decisions
-- **Decoupled Low-Code Engine with High-Code AI:** Using n8n provided visual observability, simple error retry loops, and rapid iteration of workflow logic without sacrificing Python scriptability.
-- **Strict JSON Schema Enforcement:** Guaranteed 0% formatting errors when writing lead attributes into the relational PostgreSQL database.
+- **LangChain Node Integration in n8n:** Combines visual workflow orchestration with modular agent components (LLM, Memory, Tools).
+- **Read-Only Database Safety:** Strict SQL permissions ensure zero risk of accidental table alteration or data leakage while allowing real-time product lookup.

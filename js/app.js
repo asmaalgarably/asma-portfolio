@@ -78,6 +78,8 @@
       const project = PortfolioData.projects.find(p => p.id === projectId);
       if (!project) return;
 
+      if (window.soundFX) window.soundFX.swoosh();
+
       const metricsHTML = project.metrics.map(m => `
         <div class="modal-metric-card">
           <span class="modal-metric-val">${m.value}</span>
@@ -102,7 +104,7 @@
 
         <div class="modal-section">
           <h3 class="modal-section-title">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+            <i class="fi fi-rr-folder"></i>
             System Architecture & Technical Design
           </h3>
           <p class="modal-text">${project.description}</p>
@@ -113,11 +115,11 @@
 
         <div class="modal-footer-cta">
           <a href="${project.github}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            <i class="fi fi-rr-code-branch"></i>
             Inspect GitHub Repository
           </a>
           <button type="button" class="btn btn-secondary" onclick="window.chatbot.openDrawer(); window.chatbot.dom.input.value='Tell me about ${project.title} architecture'; window.chatbot.handleSendMessage();">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+            <i class="fi fi-rr-comment-alt"></i>
             Ask RAG Assistant About This
           </button>
         </div>
@@ -166,6 +168,7 @@
 
   // Copy to clipboard helper with Toast
   window.copyToClipboard = function (text, successMsg = 'Copied to clipboard!') {
+    if (window.soundFX) window.soundFX.chime();
     navigator.clipboard.writeText(text).then(() => {
       showToast(successMsg);
     }).catch(() => {
@@ -188,6 +191,70 @@
     }, 2800);
   }
 
+  // Mobile Navigation Drawer Controller
+  const MobileNav = {
+    init() {
+      this.toggleBtn = document.getElementById('mobile-nav-toggle');
+      this.drawer = document.getElementById('mobile-drawer-menu');
+      this.links = document.querySelectorAll('.mobile-drawer-link');
+
+      if (!this.toggleBtn || !this.drawer) return;
+
+      this.toggleBtn.addEventListener('click', () => {
+        const isOpen = this.drawer.classList.contains('is-open');
+        if (isOpen) {
+          this.close();
+        } else {
+          this.open();
+        }
+      });
+
+      this.links.forEach(link => {
+        link.addEventListener('click', () => {
+          this.close();
+        });
+      });
+    },
+
+    open() {
+      this.drawer.classList.add('is-open');
+      this.toggleBtn.classList.add('is-active');
+    },
+
+    close() {
+      this.drawer.classList.remove('is-open');
+      this.toggleBtn.classList.remove('is-active');
+    }
+  };
+
+  // Scroll Reveal Animations Controller
+  const ScrollAnimator = {
+    init() {
+      const targets = document.querySelectorAll('.reveal-on-scroll, .project-card, .skill-category-card, .timeline-item');
+      if (!('IntersectionObserver' in window)) {
+        targets.forEach(el => el.classList.add('is-revealed'));
+        return;
+      }
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      targets.forEach(el => {
+        el.classList.add('reveal-on-scroll');
+        observer.observe(el);
+      });
+    }
+  };
+
   // Interactive Tech Stack Linking
   const TechStackHighlighter = {
     init() {
@@ -195,7 +262,7 @@
       skillPills.forEach(pill => {
         pill.addEventListener('click', () => {
           const skillName = pill.getAttribute('data-skill-name') || pill.textContent.trim();
-          showToast(`Filtered projects by skill: ${skillName}`);
+          showToast(`Focused skill: ${skillName}`);
           
           // Scroll smoothly to projects section
           const projectsSection = document.getElementById('projects');
@@ -207,11 +274,47 @@
     }
   };
 
+  // Sound FX Toggle Manager
+  const SoundToggleManager = {
+    init() {
+      this.btn = document.getElementById('sound-toggle');
+      this.iconOn = document.getElementById('sound-icon-on');
+      this.iconOff = document.getElementById('sound-icon-off');
+      if (!this.btn) return;
+
+      this.updateIcons();
+      this.btn.addEventListener('click', () => {
+        if (window.soundFX) {
+          const isMuted = window.soundFX.toggleMute();
+          this.updateIcons(isMuted);
+          showToast(isMuted ? 'Sound FX Muted' : 'Sound FX Enabled');
+        }
+      });
+    },
+
+    updateIcons(muted) {
+      const isMuted = muted !== undefined ? muted : (window.soundFX ? window.soundFX.isMuted : false);
+      if (this.iconOn && this.iconOff) {
+        this.iconOn.style.display = isMuted ? 'none' : 'block';
+        this.iconOff.style.display = isMuted ? 'block' : 'none';
+      }
+    }
+  };
+
   // Initialize on DOM Ready
-  document.addEventListener('DOMContentLoaded', () => {
+  function initApp() {
     ThemeManager.init();
+    SoundToggleManager.init();
     CaseStudyModal.init();
     ProjectFilters.init();
     TechStackHighlighter.init();
-  });
+    MobileNav.init();
+    ScrollAnimator.init();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initApp);
+  } else {
+    initApp();
+  }
 })();

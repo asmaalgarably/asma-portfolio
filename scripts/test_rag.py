@@ -118,12 +118,12 @@ def run_tests():
             "min_score": 0.15
         },
         {
-            "query": "Where did Asma work and what is her experience with BasiraLens?",
+            "query": "Where did Asma study and what is her academic and engineering background?",
             "expected_source": "bio.md",
             "min_score": 0.15
         },
         {
-            "query": "What autonomous agents were built with n8n and PostgreSQL?",
+            "query": "How does the n8n AI Sales Agent workflow integrate LangChain and PostgreSQL?",
             "expected_source": "n8n_sales_agent.md",
             "min_score": 0.15
         },

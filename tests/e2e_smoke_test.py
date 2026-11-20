@@ -47,18 +47,20 @@ def run_smoke_test():
         ("/css/main.css", ["--bg-primary", "--accent-primary"]),
         ("/css/portfolio.css", [".hero-section", ".project-card"]),
         ("/css/chatbot.css", [".rag-launcher", ".rag-drawer", ".rag-provenance-box"]),
-        ("/js/data-service.js", ["PortfolioData", "Nour.AI", "BasiraLens"]),
+        ("/js/data-service.js", ["PortfolioData", "Nour.AI", "ai-security-agent"]),
         ("/js/rag-engine.js", ["ServerlessRAGEngine", "cosineSimilarity", "synthesizeAnswer"]),
         ("/js/chatbot-ui.js", ["ChatbotUI", "rag-launcher", "handleSendMessage"]),
+        ("/js/canvas-3d.js", ["AIAgenticCore3D", "buildCentralCore"]),
+        ("/js/card-tilt.js", ["init3DTilt", "card-3d"]),
         ("/js/app.js", ["ThemeManager", "CaseStudyModal", "ProjectFilters"]),
         ("/data/knowledge_base/index.json", ["total_chunks", "chunks", "idf"]),
-        ("/data/knowledge_base/bio.md", ["Asma Al-Garably", "BasiraLens"]),
+        ("/data/knowledge_base/bio.md", ["Asma Al-Garably", "Al-Aqsa University"]),
         ("/data/knowledge_base/nour_ai.md", ["Nour.AI", "Django"]),
         ("/data/knowledge_base/fatoorah_ai.md", ["Fatoorah AI", "ZATCA"]),
         ("/data/knowledge_base/n8n_sales_agent.md", ["n8n", "OpenAI"]),
         ("/data/knowledge_base/langchain_agents.md", ["LangChain", "ReAct"]),
         ("/data/knowledge_base/skills_tech_stack.md", ["Retrieval-Augmented Generation", "Python"]),
-        ("/data/knowledge_base/contact_mentorship.md", ["Gaza Tech Mentorship", "github.com/asmaalgarably"])
+        ("/data/knowledge_base/contact_mentorship.md", ["asmaalgarably@gmail.com", "github.com/asmaalgarably"])
     ]
 
     passed = 0

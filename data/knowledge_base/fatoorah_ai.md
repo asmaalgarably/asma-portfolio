@@ -1,4 +1,5 @@
 # Project Case Study: Fatoorah AI (InvoiceX-Automation)
+<!-- الكلمات الدلالية: فاتورة، فواتير، ضريبة، زكاة، السعودية، أتمتة، قراءة النصوص، fatoorah, invoice, zatca, vat -->
 
 ## Project Metadata
 - **Project Name:** Fatoorah AI (InvoiceX-Automation)

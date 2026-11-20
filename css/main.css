@@ -4,39 +4,39 @@
  */
 
 :root {
-  /* Color Palette - Light Mode */
+  /* Color Palette - Light Mode: Clean Minimalist Neutral / Editorial (No Blue) */
   --bg-primary: #ffffff;
-  --bg-secondary: #f8fafc;
-  --bg-tertiary: #f1f5f9;
+  --bg-secondary: #fafafa;
+  --bg-tertiary: #f4f4f5;
   --bg-card: #ffffff;
-  --bg-card-hover: #f8fafc;
+  --bg-card-hover: #fafafa;
   
-  --border-subtle: #e2e8f0;
-  --border-strong: #cbd5e1;
-  --border-focus: #0f172a;
+  --border-subtle: #e4e4e7;
+  --border-strong: #d4d4d8;
+  --border-focus: #18181b;
 
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --text-muted: #64748b;
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
   --text-inverse: #ffffff;
 
-  --accent-primary: #0f172a;
-  --accent-secondary: #2563eb;
-  --accent-subtle: #eff6ff;
-  --accent-border: #bfdbfe;
+  --accent-primary: #18181b;
+  --accent-secondary: #10b981;
+  --accent-subtle: #f0fdf4;
+  --accent-border: #bbf7d0;
 
-  --badge-bg: #f1f5f9;
-  --badge-text: #334155;
-  --badge-border: #e2e8f0;
+  --badge-bg: #f4f4f5;
+  --badge-text: #3f3f46;
+  --badge-border: #e4e4e7;
 
-  --success-bg: #ecfdf5;
-  --success-text: #065f46;
-  --success-border: #a7f3d0;
+  --success-bg: #f0fdf4;
+  --success-text: #166534;
+  --success-border: #bbf7d0;
 
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.04);
-  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
-  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.06), 0 2px 4px -2px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
 
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
@@ -52,30 +52,30 @@
 }
 
 [data-theme="dark"] {
-  /* Color Palette - Dark Mode */
-  --bg-primary: #090d16;
-  --bg-secondary: #0f172a;
-  --bg-tertiary: #1e293b;
-  --bg-card: #0f172a;
-  --bg-card-hover: #162036;
+  /* Color Palette - Dark Mode: Pure Neutral Charcoal & Zinc (NO NAVY BLUE / ZERO KO7LI) */
+  --bg-primary: #121316;
+  --bg-secondary: #181a1e;
+  --bg-tertiary: #22252a;
+  --bg-card: #181a1e;
+  --bg-card-hover: #22252a;
 
-  --border-subtle: #1e293b;
-  --border-strong: #334155;
-  --border-focus: #94a3b8;
+  --border-subtle: #272a30;
+  --border-strong: #383c44;
+  --border-focus: #e4e4e7;
 
-  --text-primary: #f8fafc;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
-  --text-inverse: #090d16;
+  --text-primary: #fafafa;
+  --text-secondary: #d4d4d8;
+  --text-muted: #9ca3af;
+  --text-inverse: #121316;
 
-  --accent-primary: #f8fafc;
-  --accent-secondary: #3b82f6;
-  --accent-subtle: rgba(59, 130, 246, 0.12);
-  --accent-border: rgba(59, 130, 246, 0.3);
+  --accent-primary: #fafafa;
+  --accent-secondary: #10b981;
+  --accent-subtle: rgba(16, 185, 129, 0.12);
+  --accent-border: rgba(16, 185, 129, 0.25);
 
-  --badge-bg: #1e293b;
-  --badge-text: #cbd5e1;
-  --badge-border: #334155;
+  --badge-bg: #22252a;
+  --badge-text: #d4d4d8;
+  --badge-border: #383c44;
 
   --success-bg: rgba(16, 185, 129, 0.12);
   --success-text: #34d399;

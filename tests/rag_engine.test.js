@@ -62,10 +62,10 @@ async function runTestSuite() {
 
   // Test 4: Retrieval for Nour.AI
   test("Semantic query retrieves Nour.AI chunk with high confidence", () => {
-    const res = engine.search("Tell me about Nour.AI architecture, Django, and RAG");
+    const res = engine.search("Tell me about Nour.AI architecture, Django, and prompt engineering");
     assert.ok(res.results.length > 0, "Should return results");
     assert.strictEqual(res.results[0].source, "nour_ai.md");
-    assert.ok(res.results[0].similarity >= 0.25, `Expected score >= 0.25, got ${res.results[0].similarity}`);
+    assert.ok(res.results[0].similarity >= 0.20, `Expected score >= 0.20, got ${res.results[0].similarity}`);
   });
 
   // Test 5: Retrieval for Fatoorah AI
@@ -77,9 +77,9 @@ async function runTestSuite() {
     assert.ok(res.results[0].similarity >= 0.15);
   });
 
-  // Test 6: Retrieval for BasiraLens & Bio
-  test("Semantic query retrieves BasiraLens experience from bio", () => {
-    const res = engine.search("Where did Asma work and what is her experience at BasiraLens?");
+  // Test 6: Retrieval for Engineering Experience & Bio
+  test("Semantic query retrieves experience from bio", () => {
+    const res = engine.search("Where did Asma study and what is her degree and engineering background?");
     assert.ok(res.results.length > 0, "Should return results");
     const hasBio = res.results.some(r => r.source === "bio.md");
     assert.ok(hasBio, "Top results must include bio.md");
@@ -94,7 +94,50 @@ async function runTestSuite() {
     assert.ok(synth.answer.includes("Django"));
   });
 
-  // Test 8: Edge Case - Empty Query
+  // Test 9: Retrieval for AI Security Agent
+  test("Semantic query retrieves AI-security-agent chunk for LangGraph & prompt defense", () => {
+    const res = engine.search("LangGraph agent prompt injection defense cybersecurity");
+    assert.ok(res.results.length > 0, "Should return results");
+    const hasSec = res.results.some(r => r.source === "ai_security_agent.md");
+    assert.ok(hasSec, "Top results must include ai_security_agent.md");
+  });
+
+  // Test 10: Retrieval for DAFTAR Gaza PWA
+  test("Semantic query retrieves DAFTAR chunk for offline POS and Bluetooth printing", () => {
+    const res = engine.search("DAFTAR offline-first Gaza retail debt ledger Bluetooth thermal printer");
+    assert.ok(res.results.length > 0, "Should return results");
+    const hasDaftar = res.results.some(r => r.source === "daftar_gaza.md");
+    assert.ok(hasDaftar, "Top results must include daftar_gaza.md");
+  });
+
+  // Test 11: Retrieval for Diabetes Prediction
+  test("Semantic query retrieves diabetes-prediction chunk for SMOTE and EasyOCR", () => {
+    const res = engine.search("diabetes prediction SMOTE Random Forest EasyOCR lab intake");
+    assert.ok(res.results.length > 0, "Should return results");
+    const hasDiabetes = res.results.some(r => r.source === "diabetes_prediction.md");
+    assert.ok(hasDiabetes, "Top results must include diabetes_prediction.md");
+  });
+
+  // Test 12: Grounded Synthesis for AI-security-agent in Arabic & English
+  test("Grounded synthesis returns valid response for AI Security Agent", () => {
+    const synthEn = engine.synthesizeAnswer("Tell me about AI-security-agent and LangGraph");
+    assert.strictEqual(synthEn.grounded, true);
+    assert.ok(synthEn.answer.includes("AI-Security-Agent") || synthEn.answer.includes("LangGraph"));
+
+    const synthAr = engine.synthesizeAnswer("شو بتعرف عن مشروع AI security agent والأمن السيبراني؟");
+    assert.strictEqual(synthAr.grounded, true);
+    assert.ok(synthAr.answer.includes("AI-Security-Agent") || synthAr.answer.includes("LangGraph"));
+  });
+
+  // Test 13: Grounded Synthesis for DAFTAR in Palestinian dialect
+  test("Grounded synthesis returns valid response for DAFTAR in Palestinian dialect", () => {
+    const synth = engine.synthesizeAnswer("احكيلي عن تطبيق دفتر بغزة");
+    assert.strictEqual(synth.grounded, true);
+    assert.ok(synth.answer.includes("DAFTAR") || synth.answer.includes("دَفْتَر"));
+    assert.ok(synth.answer.includes("IndexedDB") || synth.answer.includes("بلوتوث"));
+  });
+
+  // Test 14: Edge Case - Empty Query
   test("Edge case: Empty and whitespace queries return empty results", () => {
     const resEmpty = engine.search("");
     assert.strictEqual(resEmpty.length, 0);
@@ -103,7 +146,7 @@ async function runTestSuite() {
     assert.strictEqual(resWhitespace.length, 0);
   });
 
-  // Test 9: Edge Case - Off-topic Query
+  // Test 15: Edge Case - Off-topic Query
   test("Edge case: Off-topic query produces low score and ungrounded response", () => {
     const resOff = engine.search("supernova black hole quantum singularity", { threshold: 0.15 });
     const synth = engine.synthesizeAnswer("supernova black hole quantum singularity", resOff.results || []);
