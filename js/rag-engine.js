@@ -244,7 +244,10 @@ ASSISTANT RESPONSE:`;
       norm.includes("ايميل") || norm.includes("بريد") || norm.includes("اتصال") ||
       norm.includes("contact") || norm.includes("reach") || norm.includes("email") ||
       norm.includes("hire") || norm.includes("collaborate") || norm.includes("talk to") ||
-      norm.includes("chat with") || norm.includes("توظيف") || norm.includes("شغل") ||
+      norm.includes("chat with") || norm.includes("connect") || norm.includes("get in touch") ||
+      norm.includes("touch") || norm.includes("work with") || norm.includes("work together") ||
+      norm.includes("i need to") || norm.includes("wanna work") || norm.includes("want to work") ||
+      norm.includes("توظيف") || norm.includes("شغل") ||
       norm.includes("نشتغل") || (norm.includes("احكي") && (norm.includes("كيف") || norm.includes("بدي") || norm.includes("لو")))
     ) {
       if (isArabic) {
