@@ -167,7 +167,7 @@ def run_tests():
         else:
             print(f"  [FAIL] Expected source '{test['expected_source']}', got '{src}' with score {score:.4f}")
 
-    print(f"\n==========================================")
+    print("\n------------------------------------------")
     print(f"Standard Query Tests: {passed}/{len(test_queries)} passed")
 
     # Edge Case 1: Empty Query
@@ -188,7 +188,7 @@ def run_tests():
         print(f"  [NOTE] Retrieved low-confidence chunk: {out_domain[0]['source']} (score: {out_domain[0]['similarity']})")
 
     if passed == len(test_queries):
-        print("\n[SUCCESS] All RAG retrieval and edge case tests passed with flying colors!")
+        print("\n[SUCCESS] All RAG retrieval and edge case tests passed.")
         return 0
     else:
         print("\n[FAILURE] Some tests failed.")

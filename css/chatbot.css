@@ -1,6 +1,5 @@
-/* 
- * Serverless RAG Chatbot Widget Styles
- * Sleek, Developer-First Drawer, Real Vector Provenance Inspector
+/*
+ * Portfolio RAG Chatbot Widget Styles
  */
 
 /* Floating Launcher */
@@ -38,7 +37,7 @@
   top: -4px;
   right: -4px;
   padding: 0.2rem 0.5rem;
-  background-color: #10b981;
+  background-color: var(--accent-secondary);
   color: #ffffff;
   font-family: var(--font-mono);
   font-size: 0.65rem;
@@ -143,9 +142,9 @@
   font-weight: 700;
   text-transform: uppercase;
   padding: 0.15rem 0.55rem;
-  background: rgba(16, 185, 129, 0.12);
-  border: 1px solid rgba(16, 185, 129, 0.3);
-  color: #10b981;
+  background: var(--accent-subtle);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-secondary);
   border-radius: var(--radius-full);
   letter-spacing: 0.04em;
   display: inline-flex;
@@ -158,7 +157,7 @@
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background-color: #10b981;
+  background-color: var(--accent-secondary);
   animation: pulse-dot 1.8s infinite;
 }
 
@@ -175,7 +174,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background-color: #10b981;
+  background-color: var(--accent-secondary);
   animation: pulse-dot 2s infinite ease-in-out;
 }
 
@@ -453,7 +452,7 @@
 }
 
 .rag-chunk-score {
-  color: #10b981;
+  color: var(--accent-secondary);
   font-weight: 600;
 }
 

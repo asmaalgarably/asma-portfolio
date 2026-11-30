@@ -1,6 +1,5 @@
 /**
- * Procedural Web Audio API Sound Effects Synthesizer
- * Zero external audio files required. High-performance, lightweight, instant playback.
+ * Web Audio API sound effects helper.
  */
 
 (function () {
@@ -33,9 +32,7 @@
       return this.isMuted;
     }
 
-    /**
-     * Soft, elegant tech click for buttons and chips
-     */
+    /* Subtle click sound for buttons and chips */
     pop() {
       if (this.isMuted) return;
       this.init();
@@ -63,9 +60,7 @@
       }
     }
 
-    /**
-     * Futuristic swoosh for 3D camera transitions and modal open
-     */
+    /* Transition swoosh for modal open */
     swoosh() {
       if (this.isMuted) return;
       this.init();
@@ -105,9 +100,7 @@
       } catch (e) {}
     }
 
-    /**
-     * Resonant chime for 3D node focus and successful actions
-     */
+    /* Confirmation chime for copy and action feedback */
     chime() {
       if (this.isMuted) return;
       this.init();
@@ -115,7 +108,7 @@
 
       try {
         const now = this.ctx.currentTime;
-        const notes = [587.33, 739.99, 880.0, 1174.66]; // D5, F#5, A5, D6 (Cyber Harmonic)
+        const notes = [587.33, 739.99, 880.0, 1174.66]; // D5, F#5, A5, D6
         notes.forEach((freq, idx) => {
           if (!this.ctx) return;
           const osc = this.ctx.createOscillator();

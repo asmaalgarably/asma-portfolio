@@ -11,8 +11,7 @@
   const ThemeManager = {
     init() {
       this.toggleBtn = document.getElementById('theme-toggle');
-      this.currentTheme = localStorage.getItem('asma_portfolio_theme') || 
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      this.currentTheme = localStorage.getItem('asma_portfolio_theme') || 'light';
       
       this.applyTheme(this.currentTheme);
 
@@ -230,7 +229,7 @@
   // Scroll Reveal Animations Controller
   const ScrollAnimator = {
     init() {
-      const targets = document.querySelectorAll('.reveal-on-scroll, .project-card, .skill-category-card, .timeline-item');
+      const targets = document.querySelectorAll('.project-card, .skill-category-card, .timeline-item');
       if (!('IntersectionObserver' in window)) {
         targets.forEach(el => el.classList.add('is-revealed'));
         return;
@@ -244,13 +243,18 @@
           }
         });
       }, {
-        threshold: 0.12,
-        rootMargin: '0px 0px -40px 0px'
+        threshold: 0.02,
+        rootMargin: '0px 0px 40px 0px'
       });
 
       targets.forEach(el => {
-        el.classList.add('reveal-on-scroll');
-        observer.observe(el);
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight + 60) {
+          el.classList.add('is-revealed');
+        } else {
+          el.classList.add('reveal-on-scroll');
+          observer.observe(el);
+        }
       });
     }
   };

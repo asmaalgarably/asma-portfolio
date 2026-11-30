@@ -9,7 +9,7 @@ const PortfolioData = {
     nameArabic: "أسماء الغرابلي",
     title: "AI Engineer",
     location: "Gaza, Palestine",
-    bio: "Computer Science graduate with AI/ML specialization from Al-Aqsa University (GPA: 94% with High Honors). Specializes in building intelligent AI-managed applications, autonomous AI Agents (LangGraph, n8n), and zero-hallucination enterprise RAG architectures.",
+    bio: "Computer Science graduate with AI/ML specialization from Al-Aqsa University (GPA: 94% with High Honors). Specializes in building AI-powered applications, autonomous AI Agents (LangGraph, n8n), and citation-backed enterprise RAG architectures.",
     github: "https://github.com/asmaalgarably",
     linkedin: "https://www.linkedin.com/in/asma-algarably",
     email: "asmaalgarably@gmail.com",

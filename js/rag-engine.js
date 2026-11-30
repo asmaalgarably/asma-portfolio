@@ -250,19 +250,19 @@ ASSISTANT RESPONSE:`;
       if (isArabic) {
         return {
           answer: `أهلاً وسهلاً فيك! يسعدني تواصلك، وبتقدر تتواصل معي مباشرة عبر:\n\n` +
-            `• 📧 **البريد الإلكتروني:** [asmaalgarably@gmail.com](mailto:asmaalgarably@gmail.com)\n` +
-            `• 💼 **LinkedIn:** [linkedin.com/in/asma-algarably](https://www.linkedin.com/in/asma-algarably)\n` +
-            `• 🐙 **GitHub:** [github.com/asmaalgarably](https://github.com/asmaalgarably)\n\n` +
-            `أنا متاحة وجاهزة لأي مشاريع أو وظائف عن بُعد (Remote) في مجالات هندسة الذكاء الاصطناعي (AI Engineering) والـ AI Agents!`,
+            `• **البريد الإلكتروني:** [asmaalgarably@gmail.com](mailto:asmaalgarably@gmail.com)\n` +
+            `• **LinkedIn:** [linkedin.com/in/asma-algarably](https://www.linkedin.com/in/asma-algarably)\n` +
+            `• **GitHub:** [github.com/asmaalgarably](https://github.com/asmaalgarably)\n\n` +
+            `متاحة للعمل والمشاريع عن بُعد (Remote) في مجالات هندسة الذكاء الاصطناعي والـ AI Agents.`,
           grounded: true
         };
       }
       return {
-        answer: `I'd love to connect! You can reach me directly through any of the following channels:\n\n` +
-          `• 📧 **Email:** [asmaalgarably@gmail.com](mailto:asmaalgarably@gmail.com)\n` +
-          `• 💼 **LinkedIn:** [linkedin.com/in/asma-algarably](https://www.linkedin.com/in/asma-algarably)\n` +
-          `• 🐙 **GitHub:** [github.com/asmaalgarably](https://github.com/asmaalgarably)\n\n` +
-          `I am actively available for remote AI Engineering positions and high-impact AI Agent / RAG projects.`,
+        answer: `You can reach me directly through any of the following channels:\n\n` +
+          `• **Email:** [asmaalgarably@gmail.com](mailto:asmaalgarably@gmail.com)\n` +
+          `• **LinkedIn:** [linkedin.com/in/asma-algarably](https://www.linkedin.com/in/asma-algarably)\n` +
+          `• **GitHub:** [github.com/asmaalgarably](https://github.com/asmaalgarably)\n\n` +
+          `Available for remote AI Engineering roles and AI Agent / RAG projects.`,
         grounded: true
       };
     }
@@ -276,12 +276,12 @@ ASSISTANT RESPONSE:`;
     ) {
       if (isArabic) {
         return {
-          answer: `أهلاً وسهلاً بك! يسعدني وجودك. تفضل، كيف بقدر أساعدك أو شو حابب تسألني اليوم؟ 😊`,
+          answer: `أهلاً بك! كيف بقدر أساعدك أو شو حابب تسأل اليوم؟`,
           grounded: true
         };
       }
       return {
-        answer: `Hey there! Great to have you here. How can I help you today? 😊`,
+        answer: `Hello! How can I help you today?`,
         grounded: true
       };
     }
@@ -296,22 +296,22 @@ ASSISTANT RESPONSE:`;
     ) {
       if (isArabic) {
         return {
-          answer: `أهلاً بك! أنا **أسماء الغرابلي**، مهندسة ذكاء اصطناعي (AI Engineer) ومطورة نظم بـ Django من غزة، فلسطين 🇵🇸.\n\n` +
-            `**مجالات تركيزي وشغلي الأساسي:**\n` +
+          answer: `أهلاً بك، أنا **أسماء الغرابلي**، مهندسة ذكاء اصطناعي (AI Engineer) ومطورة نظم بـ Django من غزة، فلسطين.\n\n` +
+            `**مجالات تركيزي الأساسية:**\n` +
             `• **بناء تطبيقات ويب مدارة بالـ AI:** دمج نماذج اللغة في واجهات مستخدم متكاملة وسريعة.\n` +
-            `• **هندسة الـ Autonomous AI Agents:** بناء وكلاء أذكياء بسلاسل تفكير منطقي ذاتية (بـ LangGraph و n8n).\n` +
-            `• **معماريات الـ RAG:** استرجاع دلالي دقيق يمنع الهلوسة ويقلل تكاليف الـ Tokens.\n\n` +
-            `بتقدر تسألني عن مشاريعي مثل **Nour.AI**، و **n8n AI Sales Agent**، و **Fatoorah AI**، أو كيف نتواصل ونشتغل سوا!`,
+            `• **هندسة الـ Autonomous AI Agents:** بناء وكلاء أذكياء بسلاسل تفكير منظمة باستخدام LangGraph و n8n.\n` +
+            `• **معماريات الـ RAG:** استرجاع دلالي دقيق يربط الإجابات بالمصادر ويقلل استهلاك الـ Tokens.\n\n` +
+            `بتقدر تسألني عن مشاريعي مثل **Nour.AI**، و **n8n AI Sales Agent**، و **Fatoorah AI**، أو طرق التواصل.`,
           grounded: true
         };
       }
       return {
-        answer: `Hi! I'm **Asma Al-Garably**, an AI Engineer and Django Developer based in Gaza, Palestine 🇵🇸.\n\n` +
-          `**My Core Focus:**\n` +
-          `• **AI-Managed Web Applications:** Integrating LLMs into high-performance web systems.\n` +
-          `• **Autonomous AI Agents:** Engineering multi-step reasoning workflows with LangGraph and n8n.\n` +
-          `• **Enterprise RAG Architectures:** Zero-hallucination semantic search and vector retrieval.\n\n` +
-          `Feel free to ask me about my projects like **Nour.AI**, **n8n Sales Agent**, **Fatoorah AI**, or how to collaborate!`,
+        answer: `Hi, I'm **Asma Al-Garably**, an AI Engineer and Django Developer based in Gaza, Palestine.\n\n` +
+          `**Core Focus:**\n` +
+          `• **AI-Powered Web Applications:** Integrating LLMs into reliable web backends and interfaces.\n` +
+          `• **Autonomous AI Agents:** Building multi-step workflows with LangGraph and n8n.\n` +
+          `• **Enterprise RAG Architectures:** Grounded semantic search and vector retrieval.\n\n` +
+          `Feel free to ask about **Nour.AI**, **n8n Sales Agent**, **Fatoorah AI**, or how to collaborate.`,
         grounded: true
       };
     }
@@ -326,14 +326,14 @@ ASSISTANT RESPONSE:`;
     ) {
       if (isArabic) {
         return {
-          answer: `تخرجت من **جامعة الأقصى** (بكالوريوس علوم الحاسوب - تخصص الذكاء الاصطناعي والتعلم الآلي) بمرتبة الشرف العالية ومعدل امتياز **94%**! 🎓✨\n\n` +
-            `دراستي وأبحاثي ركزت على خوارزميات الذكاء الاصطناعي وتعلم الآلة، معالجة اللغات الطبيعية (NLP)، ومعماريات الـ RAG والـ AI Agents.`,
+          answer: `تخرجت من **جامعة الأقصى** (بكالوريوس علوم الحاسوب - تخصص الذكاء الاصطناعي والتعلم الآلي) بمرتبة الشرف ومعدل **94%**.\n\n` +
+            `ركزت دراستي وأبحاثي على خوارزميات الذكاء الاصطناعي وتعلم الآلة، معالجة اللغات الطبيعية (NLP)، ومعماريات الـ RAG والـ AI Agents.`,
           grounded: true
         };
       }
       return {
-        answer: `I graduated from **Al-Aqsa University** with a B.Sc. in Computer Science (AI/ML Specialization) with High Honors and a **94% Cumulative GPA**! 🎓\n\n` +
-          `My studies and research centered on Machine Learning, Applied NLP, and conversational AI architectures.`,
+        answer: `I graduated from **Al-Aqsa University** with a B.Sc. in Computer Science (AI/ML Specialization) with High Honors and a **94% Cumulative GPA**.\n\n` +
+          `My studies and research focused on Machine Learning, Applied NLP, and conversational AI architectures.`,
         grounded: true
       };
     }
@@ -342,19 +342,19 @@ ASSISTANT RESPONSE:`;
     if (norm.includes("nour") || norm.includes("نور") || (topChunk && topChunk.source === "nour_ai.md")) {
       if (isArabic) {
         return {
-          answer: `**مشروع Nour.AI 🤖** هو تطبيق ويب محادثة ذكي صممته وطوّرته باستخدام **Django** وهندسة الأوامر (Prompt Engineering):\n\n` +
-            `• **الـ Backend:** مبني بـ Django لإدارة جلسات المحادثة بمرونة وأمان عالي.\n` +
-            `• **هندسة الأوامر (Prompt Engineering):** قوالب برومبت مخصصة تضمن ردوداً دقيقة ومنطقية وسرعة استجابة فائقة (< 120ms).\n` +
-            `• **واجهة مستخدم متجاوبة:** تجربة محادثة لحظية ونظيفة ومجهزة لمعمارية RAG مستقبلاً.\n\n` +
+          answer: `**مشروع Nour.AI** هو تطبيق محادثة ذكي طوّرته باستخدام **Django** وهندسة الأوامر (Prompt Engineering):\n\n` +
+            `• **الـ Backend:** مبني بـ Django لإدارة جلسات المحادثة بمرونة وأمان.\n` +
+            `• **هندسة الأوامر:** قوالب برومبت مفصولة تضمن ردوداً دقيقة وسرعة استجابة (< 120ms).\n` +
+            `• **واجهة متجاوبة:** تجربة محادثة لحظية مهيأة لدمج معمارية RAG.\n\n` +
             `رابط المستودع: [github.com/asmaalgarably/Nour-AI](https://github.com/asmaalgarably/Nour-AI)`,
           grounded: true
         };
       }
       return {
-        answer: `**Nour.AI 🤖** is a production conversational AI web application built with **Django** and prompt engineering:\n\n` +
-          `• **Django Backend:** Robust conversation session management and modular REST endpoints.\n` +
-          `• **Prompt Engineering:** Decoupled system templates ensuring structured, deterministic responses and low latency (< 120ms).\n` +
-          `• **Responsive Chat Interface:** Clean, real-time conversational streaming prepared for future document knowledge integration.\n\n` +
+        answer: `**Nour.AI** is a conversational AI web application built with **Django** and structured prompt engineering:\n\n` +
+          `• **Django Backend:** Conversation session management and modular REST endpoints.\n` +
+          `• **Prompt Engineering:** Decoupled system templates ensuring structured responses and low latency (< 120ms).\n` +
+          `• **Responsive Chat Interface:** Real-time streaming prepared for document knowledge integration.\n\n` +
           `Repository: [github.com/asmaalgarably/Nour-AI](https://github.com/asmaalgarably/Nour-AI)`,
         grounded: true
       };
@@ -368,19 +368,19 @@ ASSISTANT RESPONSE:`;
     ) {
       if (isArabic) {
         return {
-          answer: `**مشروع Fatoorah AI (InvoiceX) 📄** هو نظام ذكي متكامل لمعالجة الفواتير والتحقق المحاسبي صممته لأسواق السعودية والخليج وفق اشتراطات هيئة الزكاة والضريبة والجمارك (ZATCA):\n\n` +
-            `• **استخراج البيانات:** دمج تقنيات الرؤية الحاسوبية ونماذج الـ AI بدقة استخراج تبلغ **98.4%**.\n` +
-            `• **التحقق من معايير ZATCA:** مطابقة حسابية دقيقة لضريبة القيمة المضافة 15% وفحص الرقم الضريبي المكون من 15 خانة.\n` +
-            `• **أتمتة العمليات (UiPath RPA):** ترحيل الفواتير المعتمدة تلقائياً إلى أنظمة الـ ERP بزمن معالجة يقل عن 25 ثانية.\n\n` +
+          answer: `**مشروع Fatoorah AI (InvoiceX)** هو نظام لمعالجة الفواتير والتحقق المحاسبي لأسواق السعودية والخليج وفق اشتراطات هيئة الزكاة والضريبة والجمارك (ZATCA):\n\n` +
+            `• **استخراج البيانات:** دمج تقنيات الرؤية الحاسوبية ونماذج الـ AI بدقة استخراج **98.4%**.\n` +
+            `• **التحقق من معايير ZATCA:** مطابقة حسابية لضريبة القيمة المضافة 15% وفحص الرقم الضريبي المكون من 15 خانة.\n` +
+            `• **أتمتة العمليات (UiPath RPA):** ترحيل الفواتير المعتمدة إلى أنظمة الـ ERP في أقل من 25 ثانية.\n\n` +
             `رابط المستودع: [github.com/asmaalgarably/InvoiceX-Automation](https://github.com/asmaalgarably/InvoiceX-Automation)`,
           grounded: true
         };
       }
       return {
-        answer: `**Fatoorah AI (InvoiceX) 📄** is an automated invoice intake and compliance pipeline designed for Saudi ZATCA standards:\n\n` +
+        answer: `**Fatoorah AI (InvoiceX)** is an automated invoice intake and compliance pipeline built for Saudi ZATCA standards:\n\n` +
           `• **Computer Vision & OCR:** Bilingual intake pipeline achieving **98.4% extraction accuracy**.\n` +
           `• **ZATCA Compliance Validation:** Mathematical verification for 15% VAT and 15-digit Saudi Tax ID validation.\n` +
-          `• **UiPath RPA Automation:** Unattended bots posting verified records into enterprise ERP systems in under 25 seconds.\n\n` +
+          `• **UiPath RPA Automation:** Unattended bots posting verified records into ERP systems in under 25 seconds.\n\n` +
           `Repository: [github.com/asmaalgarably/InvoiceX-Automation](https://github.com/asmaalgarably/InvoiceX-Automation)`,
         grounded: true
       };
@@ -393,19 +393,19 @@ ASSISTANT RESPONSE:`;
     ) {
       if (isArabic) {
         return {
-          answer: `**وكيل المبيعات الذكي (n8n AI Sales Agent) ⚡** هو مسار أتمتة مستقل بنيته على منصة n8n بالدمج مع LangChain و OpenAI و PostgreSQL:\n\n` +
+          answer: `**وكيل المبيعات الذكي (n8n AI Sales Agent)** هو مسار أتمتة على منصة n8n بالدمج مع LangChain و OpenAI و PostgreSQL:\n\n` +
             `• **استقبال فوري عبر Chat Trigger:** معالجة استفسارات العملاء في أقل من 2.5 ثانية.\n` +
-            `• **تفكير بـ LangChain Agent:** تقييم متطلبات العميل واحتياجاته وتنسيق الأدوات.\n` +
-            `• **أداة استعلام PostgreSQL:** توليد استعلامات SELECT آمنة للقراءة فقط (100% Read-Only) للبحث في جداول المبيعات وتنسيق الإجابة مباشرة.\n\n` +
+            `• **تفكير بـ LangChain Agent:** تقييم متطلبات العميل وتنسيق الأدوات.\n` +
+            `• **أداة استعلام PostgreSQL:** تنفيذ استعلامات SELECT آمنة للقراءة فقط (100% Read-Only) للبحث في جداول المبيعات.\n\n` +
             `رابط المستودع: [github.com/asmaalgarably/n8n-ai-sales-agent](https://github.com/asmaalgarably/n8n-ai-sales-agent)`,
           grounded: true
         };
       }
       return {
-        answer: `The **n8n AI Sales Agent ⚡** is an autonomous sales qualification workflow built in n8n utilizing LangChain, OpenAI, and PostgreSQL:\n\n` +
-          `• **Event-Driven Intake:** Real-time Chat Trigger responding to customer inquiries in under 2.5 seconds.\n` +
+        answer: `The **n8n AI Sales Agent** is an autonomous sales qualification workflow built in n8n using LangChain, OpenAI, and PostgreSQL:\n\n` +
+          `• **Event-Driven Intake:** Real-time Chat Trigger responding to inquiries in under 2.5 seconds.\n` +
           `• **LangChain Agent Reasoning:** Coordinates conversational memory and tool selection.\n` +
-          `• **Read-Only PostgreSQL Tool:** Dynamically constructs safe SELECT queries to lookup product and sales data.\n\n` +
+          `• **Read-Only PostgreSQL Tool:** Dynamically constructs safe SELECT queries to inspect product and sales data.\n\n` +
           `Repository: [github.com/asmaalgarably/n8n-ai-sales-agent](https://github.com/asmaalgarably/n8n-ai-sales-agent)`,
         grounded: true
       };
@@ -420,19 +420,19 @@ ASSISTANT RESPONSE:`;
     ) {
       if (isArabic) {
         return {
-          answer: `**مشروع AI-Security-Agent 🛡️** هو وكيل أمن سيبراني واستخبارات تهديدات مستقل طورته باستخدام LangGraph ونموذج Google Gemini 2.5 Flash:\n\n` +
-            `• **معمارية LangGraph:** مسار عمل حلقي يدعم التفكير المنطقي بسلاسل Pydantic CoT والتصويت الذاتي.\n` +
-            `• **دفاع ضد الـ Prompt Injection:** عزل صارم لبيانات الـ RSS و NVD غير الموثوقة داخل وسوم <untrusted_data>.\n` +
+          answer: `**مشروع AI-Security-Agent** هو وكيل أمن سيبراني واستخبارات تهديدات طورته باستخدام LangGraph ونموذج Google Gemini 2.5 Flash:\n\n` +
+            `• **معمارية LangGraph:** مسار عمل حلقي يدعم التفكير المنطقي بـ Pydantic CoT والتصويت الذاتي.\n` +
+            `• **دفاع ضد الـ Prompt Injection:** عزل بيانات الـ RSS و NVD غير الموثوقة داخل وسوم <untrusted_data>.\n` +
             `• **تشغيل آلي يومي:** مسار GitHub Actions ينفذ الفحص الأمني ويرسل تقارير بريدية يومياً.\n\n` +
             `رابط المستودع: [github.com/asmaalgarably/AI-security-agent](https://github.com/asmaalgarably/AI-security-agent)`,
           grounded: true
         };
       }
       return {
-        answer: `**AI-Security-Agent 🛡️** is an autonomous threat intelligence and prompt defense agent built with LangGraph, Gemini 2.5 Flash, and Pydantic:\n\n` +
-          `• **LangGraph Workflow:** Cyclic state graph architecture incorporating Pydantic Chain-of-Thought and self-consistency voting.\n` +
-          `• **Prompt Injection Defense:** Multi-layer guardrails isolating untrusted inputs inside <untrusted_data> XML tags.\n` +
-          `• **Autonomous Execution:** Scheduled daily scans automated via GitHub Actions CI/CD.\n\n` +
+        answer: `**AI-Security-Agent** is an autonomous threat intelligence and prompt defense agent built with LangGraph, Gemini 2.5 Flash, and Pydantic:\n\n` +
+          `• **LangGraph Workflow:** Cyclic state graph incorporating Pydantic Chain-of-Thought and self-consistency voting.\n` +
+          `• **Prompt Injection Defense:** Isolates untrusted inputs inside <untrusted_data> XML boundaries.\n` +
+          `• **Scheduled Execution:** Daily scans automated via GitHub Actions CI/CD.\n\n` +
           `Repository: [github.com/asmaalgarably/AI-security-agent](https://github.com/asmaalgarably/AI-security-agent)`,
         grounded: true
       };
@@ -446,18 +446,18 @@ ASSISTANT RESPONSE:`;
     ) {
       if (isArabic) {
         return {
-          answer: `**مشروع DAFTAR (دَفْتَر) 📱** هو تطبيق نقاط بيع وسجل ديون تجاري فوري (Offline-First PWA) صممته لتجار غزة للعمل في ظروف انقطاع الإنترنت والكهرباء 🇵🇸:\n\n` +
-            `• **يعمل 100% بدون إنترنت:** تخزين محلي على المتصفح عبر IndexedDB مع استمرارية كاملة.\n` +
+          answer: `**مشروع DAFTAR (دَفْتَر)** هو تطبيق نقاط بيع وسجل ديون تجاري (Offline-First PWA) لتجار غزة للعمل بدون إنترنت:\n\n` +
+            `• **يعمل 100% بدون إنترنت:** تخزين محلي على المتصفح عبر IndexedDB.\n` +
             `• **طباعة إيصالات حرارية:** ربط مباشر بطابعات الفواتير عبر البلوتوث (Web Bluetooth API).\n` +
-            `• **فواتير مشفرة بـ QR:** توقيع رقمي HMAC لمنع التلاعب وتوليد كشوفات واتساب سريعة.\n\n` +
+            `• **فواتير مشفرة بـ QR:** توقيع رقمي HMAC لمنع التلاعب وتوليد كشوفات واتساب.\n\n` +
             `رابط المستودع: [github.com/asmaalgarably/daftar-gaza](https://github.com/asmaalgarably/daftar-gaza)`,
           grounded: true
         };
       }
       return {
-        answer: `**DAFTAR (دَفْتَر) 📱** is an offline-first retail debt ledger & micro-POS progressive web application built for merchants in Gaza 🇵🇸:\n\n` +
-          `• **Zero-Connectivity:** Offline-first state persistence using IndexedDB.\n` +
-          `• **Hardware Driver:** Direct Web Bluetooth API driver for thermal receipt printing.\n` +
+        answer: `**DAFTAR (دَفْتَر)** is an offline-first retail debt ledger and micro-POS progressive web app built for merchants in Gaza:\n\n` +
+          `• **Offline Persistence:** Client-side IndexedDB state with zero connectivity required.\n` +
+          `• **Thermal Printing:** Direct Web Bluetooth API driver for 58mm receipt printers.\n` +
           `• **QR Verification:** Tamper-evident HMAC-SHA256 signatures embedded in receipts.\n\n` +
           `Repository: [github.com/asmaalgarably/daftar-gaza](https://github.com/asmaalgarably/daftar-gaza)`,
         grounded: true
@@ -472,19 +472,19 @@ ASSISTANT RESPONSE:`;
     ) {
       if (isArabic) {
         return {
-          answer: `**مشروع فحص مخاطر السكري 🩺** هو نظام دعم قرار طبي ونموذج تعلم آلي طورته باستخدام Random Forest و SMOTE و EasyOCR:\n\n` +
+          answer: `**مشروع فحص مخاطر السكري** هو نظام دعم قرار طبي ونموذج تعلم آلي باستخدام Random Forest و SMOTE و EasyOCR:\n\n` +
             `• **موازنة البيانات بـ SMOTE:** رفع دقة الكشف (Recall) إلى 93.5% للحالات المعرضة للخطر.\n` +
-            `• **قراءة التحاليل بـ EasyOCR:** استخراج تلقائي لنسبة السكر والتراكمي من صور التحاليل.\n` +
-            `• **تقارير فورية:** توليد تقارير طبية PDF للمعاينة السريرية عبر واجهة Streamlit.\n\n` +
+            `• **قراءة التحاليل بـ EasyOCR:** استخراج تلقائي لنسبة السكر من صور التحاليل.\n` +
+            `• **تقارير فورية:** توليد تقارير طبية PDF عبر واجهة Streamlit.\n\n` +
             `رابط المستودع: [github.com/asmaalgarably/diabetes-prediction](https://github.com/asmaalgarably/diabetes-prediction)`,
           grounded: true
         };
       }
       return {
-        answer: `**Smart Diabetes Risk Assessment 🩺** is a clinical machine learning decision support pipeline built with Random Forest, SMOTE, and EasyOCR:\n\n` +
-          `• **Balanced Data:** SMOTE technique overcoming class imbalance with 93.5% recall.\n` +
-          `• **Medical Lab OCR:** Automated glucose extraction from scanned medical reports.\n` +
-          `• **Clinical Reports:** Automated PDF report generation with Streamlit dashboard.\n\n` +
+        answer: `**Smart Diabetes Risk Assessment** is a clinical ML decision-support pipeline built with Random Forest, SMOTE, and EasyOCR:\n\n` +
+          `• **Balanced Data:** SMOTE sampling overcoming class imbalance with 93.5% recall.\n` +
+          `• **Medical Lab OCR:** Automated glucose extraction from lab monitor photos.\n` +
+          `• **Clinical Reports:** Automated PDF report generation with Streamlit.\n\n` +
           `Repository: [github.com/asmaalgarably/diabetes-prediction](https://github.com/asmaalgarably/diabetes-prediction)`,
         grounded: true
       };
@@ -498,15 +498,15 @@ ASSISTANT RESPONSE:`;
       if (isArabic) {
         return {
           answer: `تفضل رابط حسابي على **GitHub**:\n\n` +
-            `👉 **[github.com/asmaalgarably](https://github.com/asmaalgarably)**\n\n` +
-            `ستجد هناك أكثر من 20 مستودعاً مفتوح المصدر في مجالات الذكاء الاصطناعي، وكلاء LangGraph و n8n، وتطبيقات الويب. يسعدني تصفحك ومشاركتك! 🐙✨`,
+            `**[github.com/asmaalgarably](https://github.com/asmaalgarably)**\n\n` +
+            `ستجد هناك مشاريعي في الذكاء الاصطناعي، وكلاء LangGraph و n8n، وتطبيقات الويب.`,
           grounded: true
         };
       }
       return {
         answer: `Here is my **GitHub** profile:\n\n` +
-          `👉 **[github.com/asmaalgarably](https://github.com/asmaalgarably)**\n\n` +
-          `Explore over 20 public repositories covering AI agents, RAG architectures, and production web systems! 🐙`,
+          `**[github.com/asmaalgarably](https://github.com/asmaalgarably)**\n\n` +
+          `Explore repositories covering AI agents, RAG architectures, and web systems.`,
         grounded: true
       };
     }
@@ -518,26 +518,26 @@ ASSISTANT RESPONSE:`;
     ) {
       if (isArabic) {
         return {
-          answer: `أبرز مشاريعي الموثقة في البورتفوليو وعلى GitHub:\n\n` +
-            `1. 🛡️ **AI-security-agent:** وكيل ذكاء اصطناعي وأمن سيبراني بـ LangGraph.\n` +
-            `2. 🤖 **Nour-AI:** تطبيق ويب ذكي مبني بـ Django وهندسة الأوامر.\n` +
-            `3. 📱 **DAFTAR:** تطبيق نقاط بيع وسجل ديون بدون إنترنت (PWA) مع طباعة حرارية.\n` +
-            `4. 📄 **Fatoorah AI:** نظام معالجة فواتير ذكي متوافق مع ضريبة ZATCA وأتمتة RPA.\n` +
-            `5. ⚡ **n8n AI Sales Agent:** وكيل مبيعات مستقل بدمج n8n و LangChain و PostgreSQL.\n` +
-            `6. 🩺 **تشخيص مخاطر السكري:** نموذج تعلم آلي بـ SMOTE و EasyOCR.\n\n` +
+          answer: `أبرز مشاريعي على GitHub:\n\n` +
+            `1. **AI-security-agent:** وكيل ذكاء اصطناعي وأمن سيبراني بـ LangGraph.\n` +
+            `2. **Nour-AI:** تطبيق ويب ذكي مبني بـ Django وهندسة الأوامر.\n` +
+            `3. **DAFTAR:** تطبيق نقاط بيع وسجل ديون بدون إنترنت (PWA) مع طباعة حرارية.\n` +
+            `4. **Fatoorah AI:** نظام معالجة فواتير متوافق مع ضريبة ZATCA وأتمتة RPA.\n` +
+            `5. **n8n AI Sales Agent:** وكيل مبيعات مستقل بدمج n8n و LangChain و PostgreSQL.\n` +
+            `6. **تشخيص مخاطر السكري:** نموذج تعلم آلي بـ SMOTE و EasyOCR.\n\n` +
             `تقدر تطلب تفاصيل أي مشروع، أو تتصفحهم على: [github.com/asmaalgarably](https://github.com/asmaalgarably)`,
           grounded: true
         };
       }
       return {
-        answer: `Here are my flagship engineering projects featured on GitHub:\n\n` +
-          `1. 🛡️ **AI-security-agent:** Autonomous cybersecurity agent with LangGraph & Gemini 2.5 Flash.\n` +
-          `2. 🤖 **Nour-AI:** Conversational AI web application built with Django.\n` +
-          `3. 📱 **DAFTAR:** Offline-first debt ledger & POS PWA for Gaza merchants.\n` +
-          `4. 📄 **Fatoorah AI:** ZATCA 15% VAT invoice intake pipeline with UiPath RPA.\n` +
-          `5. ⚡ **n8n AI Sales Agent:** Autonomous lead qualification workflow with n8n & PostgreSQL.\n` +
-          `6. 🩺 **Smart Diabetes Risk:** Clinical ML decision pipeline with SMOTE & EasyOCR.\n\n` +
-          `Explore all repositories at: [github.com/asmaalgarably](https://github.com/asmaalgarably)`,
+        answer: `Here are the featured engineering projects on GitHub:\n\n` +
+          `1. **AI-security-agent:** Autonomous cybersecurity agent with LangGraph & Gemini 2.5 Flash.\n` +
+          `2. **Nour-AI:** Conversational AI web application built with Django.\n` +
+          `3. **DAFTAR:** Offline-first debt ledger & POS PWA for Gaza merchants.\n` +
+          `4. **Fatoorah AI:** ZATCA 15% VAT invoice intake pipeline with UiPath RPA.\n` +
+          `5. **n8n AI Sales Agent:** Autonomous lead qualification workflow with n8n & PostgreSQL.\n` +
+          `6. **Smart Diabetes Risk:** Clinical ML decision pipeline with SMOTE & EasyOCR.\n\n` +
+          `All repositories: [github.com/asmaalgarably](https://github.com/asmaalgarably)`,
         grounded: true
       };
     }

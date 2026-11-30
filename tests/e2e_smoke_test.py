@@ -50,8 +50,6 @@ def run_smoke_test():
         ("/js/data-service.js", ["PortfolioData", "Nour.AI", "ai-security-agent"]),
         ("/js/rag-engine.js", ["ServerlessRAGEngine", "cosineSimilarity", "synthesizeAnswer"]),
         ("/js/chatbot-ui.js", ["ChatbotUI", "rag-launcher", "handleSendMessage"]),
-        ("/js/canvas-3d.js", ["AIAgenticCore3D", "buildCentralCore"]),
-        ("/js/card-tilt.js", ["init3DTilt", "card-3d"]),
         ("/js/app.js", ["ThemeManager", "CaseStudyModal", "ProjectFilters"]),
         ("/data/knowledge_base/index.json", ["total_chunks", "chunks", "idf"]),
         ("/data/knowledge_base/bio.md", ["Asma Al-Garably", "Al-Aqsa University"]),

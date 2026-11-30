@@ -138,6 +138,9 @@
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'rag-chip';
+        if (/[\u0600-\u06FF]/.test(query)) {
+          btn.setAttribute('dir', 'rtl');
+        }
         btn.textContent = query;
         btn.addEventListener('click', () => {
           this.dom.input.value = query;
@@ -158,22 +161,19 @@
 
       const isArabic = /[\u0600-\u06FF]/.test(text);
 
-      // Show typing / retrieval indicator with thoughtful text
+      // Show typing / retrieval indicator
       const typingId = this.showTypingIndicator(isArabic);
       this.scrollToBottom();
 
       try {
-        // Natural thinking pause (850ms - 1300ms) for realistic AI reasoning
-        const thinkingDelay = Math.floor(Math.random() * 450) + 850;
+        const thinkingDelay = Math.floor(Math.random() * 250) + 350;
         await new Promise(r => setTimeout(r, thinkingDelay));
 
         const searchResult = this.engine.search(text, { topK: 3, threshold: 0.10 });
         const synthesis = this.engine.synthesizeAnswer(text, searchResult.results || []);
         
-        // Remove typing indicator
         this.removeTypingIndicator(typingId);
 
-        // Stream assistant message with typewriter effect
         await this.appendAssistantMessageStream({
           query: text,
           answer: synthesis.answer
@@ -196,8 +196,9 @@
     appendUserMessage(text) {
       const msgEl = document.createElement('div');
       msgEl.className = 'rag-msg rag-msg-user';
+      const dirAttr = /[\u0600-\u06FF]/.test(text) ? ' dir="rtl" style="text-align:right;"' : '';
       msgEl.innerHTML = `
-        <div class="rag-msg-bubble">
+        <div class="rag-msg-bubble"${dirAttr}>
           <p>${this.escapeHTML(text)}</p>
         </div>
       `;
@@ -207,20 +208,21 @@
     async appendAssistantMessageStream({ query, answer }) {
       const msgEl = document.createElement('div');
       msgEl.className = 'rag-msg rag-msg-assistant';
+      const dirAttr = /[\u0600-\u06FF]/.test(answer) ? ' dir="rtl" style="text-align:right;"' : '';
 
       msgEl.innerHTML = `
         <div class="rag-msg-avatar" aria-hidden="true">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
         </div>
         <div class="rag-msg-body">
-          <div class="rag-msg-bubble stream-content"></div>
+          <div class="rag-msg-bubble stream-content"${dirAttr}></div>
         </div>
       `;
 
       this.dom.messagesContainer.appendChild(msgEl);
       const bubble = msgEl.querySelector('.stream-content');
 
-      // Rapid smooth token-by-token streaming effect
+      // Stream response words progressively
       const words = answer.split(' ');
       const totalWords = words.length;
       const step = totalWords > 60 ? 3 : (totalWords > 25 ? 2 : 1);
