@@ -245,8 +245,10 @@ ASSISTANT RESPONSE:`;
       norm.includes("contact") || norm.includes("reach") || norm.includes("email") ||
       norm.includes("hire") || norm.includes("collaborate") || norm.includes("talk to") ||
       norm.includes("chat with") || norm.includes("connect") || norm.includes("get in touch") ||
-      norm.includes("touch") || norm.includes("work with") || norm.includes("work together") ||
-      norm.includes("i need to") || norm.includes("wanna work") || norm.includes("want to work") ||
+      norm.includes("in touch") || norm.includes("work with") || norm.includes("work together") ||
+      norm.includes("wanna work") || norm.includes("want to work") ||
+      norm.includes("speak with") || norm.includes("speak to") || norm.includes("message u") ||
+      norm.includes("message you") ||
       norm.includes("توظيف") || norm.includes("شغل") ||
       norm.includes("نشتغل") || (norm.includes("احكي") && (norm.includes("كيف") || norm.includes("بدي") || norm.includes("لو")))
     ) {

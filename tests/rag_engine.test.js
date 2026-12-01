@@ -154,6 +154,17 @@ async function runTestSuite() {
     assert.ok(synth.answer.includes("don't have verified information"));
   });
 
+  test("Contact intent matches connect and work-with queries without hijacking project queries", () => {
+    for (const q of ["ok i need to work with u", "i need to connect with u", "get in touch", "connect"]) {
+      const res = engine.synthesizeAnswer(q, []);
+      assert.strictEqual(res.grounded, true, `Expected grounded for "${q}"`);
+      assert.ok(res.answer.includes("asmaalgarably@gmail.com"), `Expected email in reply for "${q}"`);
+    }
+    const projRes = engine.synthesizeAnswer("i need to see your projects", []);
+    assert.strictEqual(projRes.grounded, true);
+    assert.ok(projRes.answer.includes("AI-security-agent"), "Expected project list rather than contact fallback");
+  });
+
   console.log(`\n==========================================`);
   console.log(`Test Summary: ${passed}/${total} passed`);
   if (passed === total) {
